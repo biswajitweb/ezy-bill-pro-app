@@ -1,0 +1,48 @@
+.apple-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    border: 1px solid #e5e5e7;
+    border-radius: 12px;
+    overflow: hidden;
+    font-size: 14px;
+    color: #1d1d1f;
+}
+.apple-table thead th {
+    background: #f5f5f7;
+    color: #6e6e73;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e7;
+    white-space: nowrap;
+}
+.apple-table tbody td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e5e5e7;
+    vertical-align: middle;
+    background: #ffffff;
+}
+.apple-table tbody tr:last-child td {
+    border-bottom: none;
+}
+.apple-table tbody tr:hover td {
+    background: #f9f9fb;
+    transition: background 0.2s ease;
+}
+.apple-table-responsive {
+    border-radius: 12px;
+    overflow-x: auto;
+}
+@media (max-width: 768px) {
+    .apple-table {
+        font-size: 13px;
+    }
+
+    .apple-table thead th,
+    .apple-table tbody td {
+        padding: 12px;
+    }
+}

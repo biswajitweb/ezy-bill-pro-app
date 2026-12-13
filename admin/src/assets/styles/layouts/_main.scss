@@ -1,0 +1,9 @@
+.admin-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  grid-template-rows: 65px minmax(0, 1fr);
+  grid-template-areas:
+    "sidebar-content header-content"
+    "sidebar-content main-content";
+  height: 100vh;
+}

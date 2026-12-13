@@ -1,0 +1,50 @@
+
+.apple-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    background: #ffffff;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    transition:
+        transform 0.4s cubic-bezier(0.25, 0.1, 0.25, 1),
+        box-shadow 0.4s cubic-bezier(0.25, 0.1, 0.25, 1),
+        border-color 0.4s ease;
+}
+.apple-card:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.06),
+        0 16px 40px rgba(0, 0, 0, 0.04);
+    border-color: #d5d5d5;
+}
+.apple-card .card-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 20px 24px;
+    color: #1d1d1f;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+}
+.apple-card:hover .card-header{
+  color: var(--bs-primary);
+}
+.apple-card .card-body {
+    padding: 24px;
+}
+.apple-card .card-footer {
+    background: #ffffff;
+    border-top: 1px solid #e5e5e5;
+    padding: 16px 24px;
+    color: #6e6e73;
+    font-size: 14px;
+}
+@media (prefers-reduced-motion: reduce) {
+    .apple-card {
+        transition: none;
+    }
+
+    .apple-card:hover {
+        transform: none;
+    }
+}

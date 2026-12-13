@@ -1,0 +1,95 @@
+.prescription-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 24px;
+    height: 100%;
+  }
+
+  .prescription-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1d1d1f;
+    margin-bottom: 6px;
+  }
+
+  .prescription-subtitle {
+    font-size: 12px;
+    color: #86868b;
+    margin-bottom: 24px;
+  }
+
+  .prescription-grid {
+    display: grid;
+    grid-template-columns: 76px repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    align-items: center;
+  }
+
+  .prescription-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #86868b;
+    text-align: center;
+    letter-spacing: .3px;
+  }
+
+  .prescription-row-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #6e6e73;
+  }
+
+  .prescription-input {
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding: 8px 5px;
+    text-align: center;
+    font-size: 13px;
+    color: #1d1d1f;
+    background: #f5f5f7;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    outline: none;
+    transition: .2s ease;
+  }
+
+  .prescription-input:hover {
+    background: #f0f0f2;
+  }
+
+  .prescription-input:focus {
+    background: #fff;
+    border-color: var(--bs-theme);
+    box-shadow: 0 0 0 3px rgba(0,122,255,.12);
+  }
+
+  .prescription-line {
+    margin: 12px 0;
+    border-top: 1px solid #f0f0f2;
+  }
+
+  @media (max-width: 575.98px) {
+    .prescription-card {
+      padding: 16px 12px;
+    }
+
+    .prescription-grid {
+      grid-template-columns: 62px repeat(4, minmax(0, 1fr));
+      gap: 5px;
+    }
+
+    .prescription-input {
+      height: 40px;
+      font-size: 12px;
+    }
+
+    .prescription-label {
+      font-size: 10px;
+    }
+
+    .prescription-row-label {
+      font-size: 11px;
+    }
+  }
