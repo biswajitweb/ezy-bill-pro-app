@@ -33,6 +33,16 @@ export default function Navbar() {
                     }
                 </nav>
 
+                <div className='user-acount'>
+                    <div className='user-pic'>
+                        BS
+                    </div>
+                    <div className='user-info'>
+                        <div className='user-name'>Bivaan Sahu</div>
+                        <div className='user-plan'>Free</div>
+                    </div>
+                </div>
+
             </aside>
         </>
     )

@@ -1,9 +1,10 @@
 /* START */
 .sidebar-content {
   grid-area: sidebar-content;
-  background: #111C36;
+  background: #0d0d0e;
   color: #fff;
   overflow-y: auto;
+  position: relative;
 }
 
 .sidebar-brand {
@@ -31,12 +32,12 @@
 }
 
 .sidebar-content .nav-link:hover {
-  background: #1F2C58;
+  background: #01300e;
   color: #fff;
 }
 
 .sidebar-content .nav-link.active {
-  background: #315BEA;
+  background: var(--bs-primary);
   color: #fff;
 }
 
