@@ -1,5 +1,7 @@
 import React from 'react'
 import { STATIC_IMAGE } from '../utils/staticFile'
+import { NavLink } from 'react-router-dom'
+import adminMenu from '../config/adminMenu'
 
 export default function Navbar() {
     return (
@@ -11,14 +13,24 @@ export default function Navbar() {
                 </div>
 
                 <nav className="sidebar-nav">
-                    <a href="#" className="nav-link active"><i className="bi bi-speedometer2"></i>Dashboard</a>
-                    <a href="#" className="nav-link"><i className="bi bi-cart"></i>Billing</a>
-                    <a href="#" className="nav-link"><i className="bi bi-box-seam"></i>Products</a>
-                    <a href="#" className="nav-link"><i className="bi bi-receipt"></i>Orders</a>
-                    <a href="#" className="nav-link"><i className="bi bi-people"></i>Customers</a>
-                    <a href="#" className="nav-link"><i className="bi bi-wallet2"></i>Bills & Receipts</a>
-                    <a href="#" className="nav-link"><i className="bi bi-bar-chart"></i>Reports</a>
-                    <a href="#" className="nav-link"><i className="bi bi-gear"></i>Settings</a>
+                    {
+                        adminMenu.map((menu)=>{
+                            return(
+                                <>
+                                    <NavLink
+                                        key={menu.path}
+                                        to={menu.path}
+                                        className={({ isActive }) =>
+                                            `nav-link ${isActive ? 'active' : ''}`
+                                        }
+                                    >
+                                        <i className={`bi ${menu.icon}`}></i>
+                                        {menu.title}
+                                    </NavLink>
+                                </>
+                            )
+                        })
+                    }
                 </nav>
 
             </aside>

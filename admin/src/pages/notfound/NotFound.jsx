@@ -3,7 +3,7 @@ import React from 'react'
 export default function NotFound() {
     return (
         <>
-            <h1>Not found page....</h1>
+            <h6><b>Page not found</b></h6>
         </>
     )
 }
