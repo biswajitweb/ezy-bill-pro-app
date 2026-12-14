@@ -39,7 +39,7 @@ export default function Navbar() {
                     </div>
                     <div className='user-info'>
                         <div className='user-name'>Bivaan Sahu</div>
-                        <div className='user-plan'>Free</div>
+                        <div className='user-plan'>Damana Shop</div>
                     </div>
                 </div>
 
