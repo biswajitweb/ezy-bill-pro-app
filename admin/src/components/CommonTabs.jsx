@@ -15,6 +15,7 @@ export default function CommonTabs({
                             type="button"
                             className={`nav-link ${tab.id === activeTab ? "active" : ""}`}
                             onClick={() => onChange(tab.id)}
+                            disabled={tab.id === activeTab}
                         >
                             {tab.label}
                         </button>
