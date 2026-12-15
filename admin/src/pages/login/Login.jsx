@@ -9,10 +9,6 @@ export default function Login() {
                     <div className="card-body">
                         <div className="row">
                             <div className="col-md-12">
-                                <button className="btn btn-primary mb-3">Login with Google</button>
-                                <div>OR</div>
-                            </div>
-                            <div className="col-md-12">
                                 <div className="form-field mb-3">
                                     <label for="name" className="form-label mb-2">Email/phone</label>
                                     <input type="text" className="form-control " id="name" placeholder="" />
@@ -27,7 +23,8 @@ export default function Login() {
                         </div>
                     </div>
                     <div className="card-footer">
-                        <button className="btn btn-primary">Login</button>
+                        <button className="btn btn-primary w-100">Login</button>
+                        <div className='mt-3'>Are you not register <button class="btn btn-link p-0">Register</button></div>
                     </div>
                 </div>
             </div>

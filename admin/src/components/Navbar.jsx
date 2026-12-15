@@ -25,7 +25,7 @@ export default function Navbar() {
                                         }
                                     >
                                         <i className={`bi ${menu.icon}`}></i>
-                                        {menu.title}
+                                        <span>{menu.title}</span>
                                     </NavLink>
                                 </>
                             )

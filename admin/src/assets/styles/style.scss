@@ -1,9 +1,17 @@
 @use './abstracts/variables';
-@use './pages/login';
-@use './pages/industry-optical';
+
+@use './components/card';
+@use './components/form';
 @use './components/header';
+@use './components/nav';
 @use './components/sidebar';
+@use './components/table';
+
 @use './layouts/main';
+
+@use './pages/login';
+@use './pages/success';
+@use './pages/industry-optical';
 
 
 * {
@@ -14,7 +22,7 @@
 .btn-primary {
     --bs-btn-color: #ffffff;
     --bs-btn-bg: var(--bs-primary);
-    --bs-btn-border-color: #315BEA;
+    --bs-btn-border-color: var(--bs-primary);
 
     --bs-btn-hover-color: #ffffff;
     --bs-btn-hover-bg: #2449C5;
@@ -47,6 +55,25 @@ table tr td{
   padding: 24px;
   background: #f5f6f8;
   position: relative;
+  z-index: 1;
+    @media (max-width: 767px) {
+              grid-area: main-content;
+
+        min-width: 0;
+        min-height: 0;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        padding: 16px;
+        background: #f5f6f8;
+
+        position: relative;
+        z-index: 1;
+
+        /* Smooth mobile scrolling */
+        -webkit-overflow-scrolling: touch;
+    }
 }
 
 .advance-balance-wrap{
@@ -373,6 +400,9 @@ table tr td{
   &:hover{
     background-color: #00290b;
   }
+    @media (max-width: 767px) {
+      display: none;
+    }
 
   .user-pic {
     min-width: 30px;

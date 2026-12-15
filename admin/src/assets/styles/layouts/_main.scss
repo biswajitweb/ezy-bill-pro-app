@@ -6,4 +6,18 @@
     "sidebar-content header-content"
     "sidebar-content main-content";
   height: 100vh;
+  @media (max-width: 767px) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: 60px minmax(0, 1fr) 65px;
+        grid-template-areas:
+            "header-content"
+            "main-content"
+            "sidebar-content";
+
+        height: 100dvh;
+        overflow: hidden;
+
+
+  }
 }
