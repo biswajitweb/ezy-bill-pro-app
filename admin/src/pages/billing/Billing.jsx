@@ -1,21 +1,19 @@
-import React from 'react'
+import React, { lazy, useState } from 'react'
+import allTabs from '../../config/allTabs'
+const CommonTabs = lazy(()=>import("../../components/CommonTabs"));
 
 export default function Billing() {
-    return (
-        <>
-              <div className="row mb-3">
+  const [activeTab, setActiveTab] = useState("quick-billing");
+  const billingTabs =  allTabs.find(item => item.billing)?.billing;
+  return (
+    <>
+    <div className="row mb-3">
         <div className="col-md-12">
-           <ul className="nav apple-nav">
-            <li className="nav-item">
-              <a className="nav-link active" href="quick-bill.html">Quick Billing</a>
-            </li>
-            <li className="nav-item">
-              <a className="nav-link" href="product-bill.html">Product Billing</a>
-            </li>
-            <li className="nav-item">
-              <a className="nav-link " href="custom-order.html">Optical Order</a>
-            </li>
-          </ul>
+           <CommonTabs
+              tabs={billingTabs}
+              activeTab={activeTab}
+              onChange={setActiveTab}
+            />
         </div>
       </div>
       <div className="row">
