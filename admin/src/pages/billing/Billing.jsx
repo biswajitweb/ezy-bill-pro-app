@@ -3,62 +3,62 @@ import React from 'react'
 export default function Billing() {
     return (
         <>
-              <div class="row mb-3">
-        <div class="col-md-12">
-           <ul class="nav apple-nav">
-            <li class="nav-item">
-              <a class="nav-link active" href="quick-bill.html">Quick Billing</a>
+              <div className="row mb-3">
+        <div className="col-md-12">
+           <ul className="nav apple-nav">
+            <li className="nav-item">
+              <a className="nav-link active" href="quick-bill.html">Quick Billing</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="product-bill.html">Product Billing</a>
+            <li className="nav-item">
+              <a className="nav-link" href="product-bill.html">Product Billing</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link " href="custom-order.html">Optical Order</a>
+            <li className="nav-item">
+              <a className="nav-link " href="custom-order.html">Optical Order</a>
             </li>
           </ul>
         </div>
       </div>
-      <div class="row">
-        <div class="col-md-8">
-          <div class="card apple-card mb-3">
-            <div class="card-header">
+      <div className="row">
+        <div className="col-md-8">
+          <div className="card apple-card mb-3">
+            <div className="card-header">
               1. Customer Details
             </div>
-            <div class="card-body">
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="form-field mb-3">
-                    <label for="name" class="form-label mb-2">Customer Name *</label>
-                    <input type="text" class="form-control " id="name" placeholder="" />
+            <div className="card-body">
+              <div className="row">
+                <div className="col-md-6">
+                  <div className="form-field mb-3">
+                    <label for="name" className="form-label mb-2">Customer Name *</label>
+                    <input type="text" className="form-control " id="name" placeholder="" />
                   </div>
                 </div>
-                <div class="col-md-6">
-                  <div class="form-field mb-3">
-                    <label for="mobile" class="form-label mb-2">Phone Number *</label>
-                    <input type="text" class="form-control " id="mobile" placeholder="" />
+                <div className="col-md-6">
+                  <div className="form-field mb-3">
+                    <label for="mobile" className="form-label mb-2">Phone Number *</label>
+                    <input type="text" className="form-control " id="mobile" placeholder="" />
                   </div>
                 </div>
-                <div class="col-md-12">
-                  <div class="form-field">
-                    <label for="address" class="form-label mb-2">Billing Address</label>
-                    <input type="text" class="form-control " id="address" placeholder="" />
+                <div className="col-md-12">
+                  <div className="form-field">
+                    <label for="address" className="form-label mb-2">Billing Address</label>
+                    <input type="text" className="form-control " id="address" placeholder="" />
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <div class="card apple-card">
-            <div class="card-header">
+          <div className="card apple-card">
+            <div className="card-header">
               2. Item Details
             </div>
-            <div class="card-body">
+            <div className="card-body">
             
 <style>
  
 </style>
 
-<div class="item-entry">
-  <div class="item-header">
+<div className="item-entry">
+  <div className="item-header">
     <div>Item</div>
     <div>Quantity</div>
     <div>Unit</div>
@@ -66,21 +66,21 @@ export default function Billing() {
     <div></div>
   </div>
 
-  <div class="item-row">
+  <div className="item-row">
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Item</label>
-      <input type="text" class="form-control" name="item_name[]" value="Item 1" placeholder="Enter item name" />
+      <input type="text" className="form-control" name="item_name[]" value="Item 1" placeholder="Enter item name" />
     </div>
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Quantity</label>
-      <input type="number" class="form-control" name="quantity[]" value="1" min="0" step="any" />
+      <input type="number" className="form-control" name="quantity[]" value="1" min="0" step="any" />
     </div>
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Unit</label>
-      <select class="form-select" name="unit[]">
+      <select className="form-select" name="unit[]">
         <option value="">Select</option>
         <option value="Piece">Piece</option>
         <option value="Kg">Kg</option>
@@ -95,32 +95,32 @@ export default function Billing() {
       </select>
     </div>
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Price (₹)</label>
-      <input type="number" class="form-control" name="price[]" value="1499" min="0" step="0.01" />
+      <input type="number" className="form-control" name="price[]" value="1499" min="0" step="0.01" />
     </div>
 
-    <button type="button" class="item-remove" aria-label="Remove item">
-      <i class="bi bi-x-lg"></i>
+    <button type="button" className="item-remove" aria-label="Remove item">
+      <i className="bi bi-x-lg"></i>
     </button>
 
   </div>
 
-  <div class="item-row">
+  <div className="item-row">
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Item</label>
-      <input type="text" class="form-control" name="item_name[]" value="Item 2" placeholder="Enter item name" />
+      <input type="text" className="form-control" name="item_name[]" value="Item 2" placeholder="Enter item name" />
     </div>
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Quantity</label>
-      <input type="number" class="form-control" name="quantity[]" value="1" min="0" step="any" />
+      <input type="number" className="form-control" name="quantity[]" value="1" min="0" step="any" />
     </div>
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Unit</label>
-      <select class="form-select" name="unit[]">
+      <select className="form-select" name="unit[]">
         <option value="">Select</option>
         <option value="Piece">Piece</option>
         <option value="Kg" selected>Kg</option>
@@ -135,32 +135,32 @@ export default function Billing() {
       </select>
     </div>
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Price (₹)</label>
-      <input type="number" class="form-control" name="price[]" value="2499" min="0" step="0.01" />
+      <input type="number" className="form-control" name="price[]" value="2499" min="0" step="0.01" />
     </div>
 
-    <button type="button" class="item-remove" aria-label="Remove item">
-      <i class="bi bi-x-lg"></i>
+    <button type="button" className="item-remove" aria-label="Remove item">
+      <i className="bi bi-x-lg"></i>
     </button>
 
   </div>
 
-  <div class="item-row">
+  <div className="item-row">
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Item</label>
-      <input type="text" class="form-control" name="item_name[]" placeholder="Enter item name" />
+      <input type="text" className="form-control" name="item_name[]" placeholder="Enter item name" />
     </div>
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Quantity</label>
-      <input type="number" class="form-control" name="quantity[]" min="0" step="any" placeholder="0" />
+      <input type="number" className="form-control" name="quantity[]" min="0" step="any" placeholder="0" />
     </div>
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Unit</label>
-      <select class="form-select" name="unit[]">
+      <select className="form-select" name="unit[]">
         <option value="" selected>Select</option>
         <option value="Piece">Piece</option>
         <option value="Kg">Kg</option>
@@ -175,18 +175,18 @@ export default function Billing() {
       </select>
     </div>
 
-    <div class="item-field">
+    <div className="item-field">
       <label>Price (₹)</label>
-      <input type="number" class="form-control" name="price[]" min="0" step="0.01" placeholder="0.00" />
+      <input type="number" className="form-control" name="price[]" min="0" step="0.01" placeholder="0.00" />
     </div>
 
-    <button type="button" class="item-remove" aria-label="Remove item">
-      <i class="bi bi-x-lg"></i>
+    <button type="button" className="item-remove" aria-label="Remove item">
+      <i className="bi bi-x-lg"></i>
     </button>
 
   </div>
-  <button type="button" class="add-item-btn">
-    <i class="bi bi-plus-circle"></i>
+  <button type="button" className="add-item-btn">
+    <i className="bi bi-plus-circle"></i>
     Add another item
   </button>
 
@@ -195,42 +195,42 @@ export default function Billing() {
             </div>
           </div>
         </div>
-        <div class="col-md-4">
-          <aside class="order-summary sticky-top">
-            <div class="card apple-card">
-            <div class="card-header">
+        <div className="col-md-4">
+          <aside className="order-summary sticky-top">
+            <div className="card apple-card">
+            <div className="card-header">
               Order summary
             </div>
-            <div class="card-body">              
-              <div class="d-flex justify-content-between mb-3">
-                <span class="text-secondary">Item 1</span>
-                <span class="fw-semibold">₹1,499</span>
+            <div className="card-body">              
+              <div className="d-flex justify-content-between mb-3">
+                <span className="text-secondary">Item 1</span>
+                <span className="fw-semibold">₹1,499</span>
               </div>
 
-              <div class="d-flex justify-content-between mb-3">
-                <span class="text-secondary">Item 2</span>
-                <span class="fw-semibold">₹2,499</span>
+              <div className="d-flex justify-content-between mb-3">
+                <span className="text-secondary">Item 2</span>
+                <span className="fw-semibold">₹2,499</span>
               </div>
 
-              <hr class="my-3" />
+              <hr className="my-3" />
 
-              <div class="d-flex justify-content-between align-items-center mb-4">
-                <span class="fw-semibold">Subtotal</span>
-                <span class="fw-bold fs-5">₹4,200</span>
+              <div className="d-flex justify-content-between align-items-center mb-4">
+                <span className="fw-semibold">Subtotal</span>
+                <span className="fw-bold fs-5">₹4,200</span>
               </div>
 
-              <div class="row mb-3">
-                <div class="col-6">
-                  <label for="discount" class="form-label fw-semibold small me-3"> Discount </label>
-                  <div class="input-group">
-                    <span class="input-group-text">₹</span>
-                    <input type="number" class="form-control" id="discount" value="0" min="0"
+              <div className="row mb-3">
+                <div className="col-6">
+                  <label for="discount" className="form-label fw-semibold small me-3"> Discount </label>
+                  <div className="input-group">
+                    <span className="input-group-text">₹</span>
+                    <input type="number" className="form-control" id="discount" value="0" min="0"
                       placeholder="Enter discount" />
                   </div>
                 </div>
-                <div class="col-6">
-                  <label for="gstTax" class="form-label fw-semibold small"> GST / Tax </label>
-                  <select class="form-select" id="gstTax">
+                <div className="col-6">
+                  <label for="gstTax" className="form-label fw-semibold small"> GST / Tax </label>
+                  <select className="form-select" id="gstTax">
                     <option value="0" selected>0%</option>
                     <option value="5">5%</option>
                     <option value="18">18%</option>
@@ -239,55 +239,55 @@ export default function Billing() {
                 </div>
               </div>
 
-              <div class="d-flex justify-content-between align-items-center mb-3">
-                <span class="fw-bold fs-5">Total Amount</span>
-                <span class="fw-bold fs-3 text-primary">₹4,200</span>
+              <div className="d-flex justify-content-between align-items-center mb-3">
+                <span className="fw-bold fs-5">Total Amount</span>
+                <span className="fw-bold fs-3 text-primary">₹4,200</span>
               </div>
 
-              <div class="row mb-3">
-                <div class="col-6">
-                  <label for="advanceReceived" class="form-label fw-semibold small text-nowrap me-3"> Advance received
+              <div className="row mb-3">
+                <div className="col-6">
+                  <label for="advanceReceived" className="form-label fw-semibold small text-nowrap me-3"> Advance received
                   </label>
-                  <div class="input-group">
-                    <span class="input-group-text">₹</span>
-                    <input type="number" class="form-control" id="advanceReceived" value="1000" min="0"
+                  <div className="input-group">
+                    <span className="input-group-text">₹</span>
+                    <input type="number" className="form-control" id="advanceReceived" value="1000" min="0"
                       placeholder="Enter advance amount" />
                   </div>
                 </div>
-                <div class="col-6">
-                  <label for="" class="form-label fw-semibold small text-nowrap me-3"> Balance Due</label>
-                  <div class="fw-bold fs-5 text-danger w-100 advance-balance-wrap">₹3,200</div>
+                <div className="col-6">
+                  <label for="" className="form-label fw-semibold small text-nowrap me-3"> Balance Due</label>
+                  <div className="fw-bold fs-5 text-danger w-100 advance-balance-wrap">₹3,200</div>
                 </div>
               </div>
 
-              <label class="form-label fw-semibold small">
+              <label className="form-label fw-semibold small">
                 Payment method
               </label>
 
-              <div class="d-flex gap-2 mb-4">
-                <button type="button" class="btn btn-outline-secondary flex-fill">
+              <div className="d-flex gap-2 mb-4">
+                <button type="button" className="btn btn-outline-secondary flex-fill">
                   Cash
                 </button>
 
-                <button type="button" class="btn btn-primary flex-fill">
+                <button type="button" className="btn btn-primary flex-fill">
                   UPI
                 </button>
 
-                <button type="button" class="btn btn-outline-secondary flex-fill">
+                <button type="button" className="btn btn-outline-secondary flex-fill">
                   Card
                 </button>
 
-                <button type="button" class="btn btn-outline-secondary flex-fill">
+                <button type="button" className="btn btn-outline-secondary flex-fill">
                   Other
                 </button>
               </div>
 
-              <div class="d-grid gap-2">
-                <button type="button" class="btn btn-primary btn-lg">
+              <div className="d-grid gap-2">
+                <button type="button" className="btn btn-primary btn-lg">
                   Create Bill
                 </button>
 
-                <button type="button" class="btn btn-light btn-lg">
+                <button type="button" className="btn btn-light btn-lg">
                   Cancel
                 </button>
               </div>

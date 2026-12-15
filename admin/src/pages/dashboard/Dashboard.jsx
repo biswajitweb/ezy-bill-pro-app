@@ -5,8 +5,8 @@ export default function Dashboard() {
         <>
             <article className='mb-3'>
         <h6>Today's Sales Overview</h6>
-         <div class="apple-table-responsive">
-        <table class="table apple-table">
+         <div className="apple-table-responsive">
+        <table className="table apple-table">
           <thead>
             <tr>
               <th>Today's Sales</th>
@@ -19,12 +19,12 @@ export default function Dashboard() {
           </thead>
           <tbody>
             <tr>
-              <td class="text-success">₹24,000</td>
+              <td className="text-success">₹24,000</td>
               <td>25</td>
               <td>18</td>
-              <td class="text-danger">₹12,500</td>
-              <td class="text-danger">8 Items</td>
-              <td class="text-primary">5 Orders</td>
+              <td className="text-danger">₹12,500</td>
+              <td className="text-danger">8 Items</td>
+              <td className="text-primary">5 Orders</td>
             </tr>
           </tbody>
         </table>
