@@ -4,25 +4,25 @@ export default function Bills() {
     return (
         <>
             <h6>Bills</h6>
-      <ul class="nav apple-nav mb-3">
-            <li class="nav-item">
-              <a class="nav-link active" href="">All Bills</a>
+      <ul className="nav apple-nav mb-3">
+            <li className="nav-item">
+              <a className="nav-link active" href="">All Bills</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="">Paid</a>
+            <li className="nav-item">
+              <a className="nav-link" href="">Paid</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link " href="">Unpaid</a>
+            <li className="nav-item">
+              <a className="nav-link " href="">Unpaid</a>
             </li>
-             <li class="nav-item">
-              <a class="nav-link" href="">Partial</a>
+             <li className="nav-item">
+              <a className="nav-link" href="">Partial</a>
             </li>
-             <li class="nav-item">
-              <a class="nav-link" href="">Receipts</a>
+             <li className="nav-item">
+              <a className="nav-link" href="">Receipts</a>
             </li>
           </ul>
-      <div class="apple-table-responsive">
-        <table class="table apple-table">
+      <div className="apple-table-responsive">
+        <table className="table apple-table">
           <thead>
             <tr>
               <th>Bill No.</th>
@@ -68,8 +68,8 @@ export default function Bills() {
 
 
       <h6>Receipts</h6>
-      <div class="apple-table-responsive">
-      <table class="table apple-table">
+      <div className="apple-table-responsive">
+      <table className="table apple-table">
         <thead>
           <tr>
             <th>Receipt No.</th>

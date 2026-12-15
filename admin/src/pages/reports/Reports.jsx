@@ -4,8 +4,8 @@ export default function Reports() {
     return (
         <>
              <h6>Sales Report</h6>
-      <div class="apple-table-responsive">
-      <table class="table apple-table">
+      <div className="apple-table-responsive">
+      <table className="table apple-table">
         <thead>
           <tr>
             <th>Date</th>
@@ -42,8 +42,8 @@ export default function Reports() {
       </div>
 
       <h6>Stock Report</h6>
-      <div class="apple-table-responsive">
-      <table class="table apple-table">
+      <div className="apple-table-responsive">
+      <table className="table apple-table">
         <thead>
           <tr>
             <th>Product</th>
@@ -80,8 +80,8 @@ export default function Reports() {
       </div>
 
       <h6>Outstanding Report</h6>
-      <div class="apple-table-responsive">
-      <table class="table apple-table">
+      <div className="apple-table-responsive">
+      <table className="table apple-table">
         <thead>
           <tr>
             <th>Customer</th>

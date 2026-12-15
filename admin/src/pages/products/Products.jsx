@@ -3,26 +3,26 @@ import React from 'react'
 export default function Products() {
     return (
         <>
-            <div class="d-flex justify-content-between">
+            <div className="d-flex justify-content-between">
         <h6>Products</h6>
-        <button type="button" class="btn btn-primary" onclick="window.location.href='add-new-product.html'"> Add Product</button>
+        <button type="button" className="btn btn-primary" onclick="window.location.href='add-new-product.html'"> Add Product</button>
       </div>
-      <ul class="nav apple-nav mb-3">
-            <li class="nav-item">
-              <a class="nav-link active" href="">All Products</a>
+      <ul className="nav apple-nav mb-3">
+            <li className="nav-item">
+              <a className="nav-link active" href="">All Products</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="">Sunglasses</a>
+            <li className="nav-item">
+              <a className="nav-link" href="">Sunglasses</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="">Frames</a>
+            <li className="nav-item">
+              <a className="nav-link" href="">Frames</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="">Accessories</a>
+            <li className="nav-item">
+              <a className="nav-link" href="">Accessories</a>
             </li>
           </ul>
-          <div class="apple-table-responsive">
-      <table class="table apple-table">
+          <div className="apple-table-responsive">
+      <table className="table apple-table">
         <thead>
           <tr>
             <th>Product</th>
@@ -44,8 +44,8 @@ export default function Products() {
             <td>₹7,490</td>
             <td>12 units</td>
             <td>In stock</td>
-            <td><button class="btn btn-sm btn-primary">Print Barcode</button></td>
-            <td><i class="bi bi-three-dots"></i></td>
+            <td><button className="btn btn-sm btn-primary">Print Barcode</button></td>
+            <td><i className="bi bi-three-dots"></i></td>
           </tr>
           <tr>
             <td>
@@ -56,8 +56,8 @@ export default function Products() {
             <td>₹2,890</td>
             <td>85 units</td>
             <td>In stock</td>
-            <td><button class="btn btn-sm btn-primary">Print Barcode</button></td>
-            <td><i class="bi bi-three-dots"></i></td>
+            <td><button className="btn btn-sm btn-primary">Print Barcode</button></td>
+            <td><i className="bi bi-three-dots"></i></td>
           </tr>
           <tr>
             <td>
@@ -69,8 +69,8 @@ export default function Products() {
             <td>₹299</td>
             <td>3 units</td>
             <td>Low stock</td>
-            <td><button class="btn btn-sm btn-primary">Print Barcode</button></td>
-            <td><i class="bi bi-three-dots"></i></td>
+            <td><button className="btn btn-sm btn-primary">Print Barcode</button></td>
+            <td><i className="bi bi-three-dots"></i></td>
           </tr>
         </tbody>
       </table>

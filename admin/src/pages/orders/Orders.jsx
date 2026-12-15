@@ -4,28 +4,28 @@ export default function Orders() {
     return (
         <>
             <h6>Order</h6>
-       <ul class="nav apple-nav mb-3">
-            <li class="nav-item">
-              <a class="nav-link active" href="">All Orders</a>
+       <ul className="nav apple-nav mb-3">
+            <li className="nav-item">
+              <a className="nav-link active" href="">All Orders</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="">Pending</a>
+            <li className="nav-item">
+              <a className="nav-link" href="">Pending</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link " href="">In Progress</a>
+            <li className="nav-item">
+              <a className="nav-link " href="">In Progress</a>
             </li>
-             <li class="nav-item">
-              <a class="nav-link" href="">Ready</a>
+             <li className="nav-item">
+              <a className="nav-link" href="">Ready</a>
             </li>
-             <li class="nav-item">
-              <a class="nav-link" href="">Delivered</a>
+             <li className="nav-item">
+              <a className="nav-link" href="">Delivered</a>
             </li>
-             <li class="nav-item">
-              <a class="nav-link" href="">Cancelled</a>
+             <li className="nav-item">
+              <a className="nav-link" href="">Cancelled</a>
             </li>
           </ul>
-        <div class="apple-table-responsive">
-      <table class="table apple-table">
+        <div className="apple-table-responsive">
+      <table className="table apple-table">
         <thead>
           <tr>
             <th>Order</th>
@@ -54,7 +54,7 @@ export default function Orders() {
             <td>₹4000</td>
             <td>21 Jan 2027</td>
             <td>In Progress</td>
-            <td><i class="bi bi-three-dots"></i></td>
+            <td><i className="bi bi-three-dots"></i></td>
           </tr>
           <tr>
             <td>
@@ -70,7 +70,7 @@ export default function Orders() {
             <td>₹3000</td>
             <td>21 Jan 2027</td>
             <td>Ready</td>
-            <td><i class="bi bi-three-dots"></i></td>
+            <td><i className="bi bi-three-dots"></i></td>
           </tr>
           <tr>
             <td>
@@ -86,7 +86,7 @@ export default function Orders() {
             <td>₹3000</td>
             <td>21 Jan 2027</td>
             <td>Delivered</td>
-            <td><i class="bi bi-three-dots"></i></td>
+            <td><i className="bi bi-three-dots"></i></td>
           </tr>
         </tbody>
       </table>

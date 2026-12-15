@@ -4,15 +4,15 @@ export default function Customers() {
     return (
         <>
              <h6>Customer</h6>
-      <ul class="nav apple-nav mb-3">
-            <li class="nav-item">
-              <a class="nav-link active" href="">All Customers</a>
+      <ul className="nav apple-nav mb-3">
+            <li className="nav-item">
+              <a className="nav-link active" href="">All Customers</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="">Due Payments</a>
+            <li className="nav-item">
+              <a className="nav-link" href="">Due Payments</a>
             </li>
           </ul>
-      <table class="table apple-table">
+      <table className="table apple-table">
         <thead>
           <tr>
             <th>Customer</th>
@@ -36,7 +36,7 @@ export default function Customers() {
             <td>₹4,450</td>
             <td>₹550</td>
             <td>1 Jan 2027</td>
-            <td><i class="bi bi-three-dots"></i></td>
+            <td><i className="bi bi-three-dots"></i></td>
           </tr>
           <tr>
             <td>
@@ -48,7 +48,7 @@ export default function Customers() {
             <td>₹2,450</td>
             <td>₹850</td>
             <td>5 Feb 2027</td>
-            <td><i class="bi bi-three-dots"></i></td>
+            <td><i className="bi bi-three-dots"></i></td>
           </tr>
           <tr>
             <td>Neha Gupta</td>
@@ -58,7 +58,7 @@ export default function Customers() {
             <td>₹2,450</td>
             <td>₹850</td>
             <td>7 Mar 2027</td>
-            <td><i class="bi bi-three-dots"></i></td>
+            <td><i className="bi bi-three-dots"></i></td>
           </tr>
         </tbody>
       </table>

@@ -4,19 +4,19 @@ export default function Settings() {
     return (
         <>
             <h6>Business</h6>
-      <div class="apple-table-responsive">
-      <table class="table apple-table">
+      <div className="apple-table-responsive">
+      <table className="table apple-table">
         <tbody>
           <tr>
             <td width="25%">Shop Name</td>
             <td width="75%">
-              <input class="form-control" type="text" value="Lens Craft" />
+              <input className="form-control" type="text" value="Lens Craft" />
             </td>
           </tr>
           <tr>
             <td>Business Type</td>
             <td>
-              <select class="form-select " id="fieldSelect">
+              <select className="form-select " id="fieldSelect">
                 <option selected="">Select</option>
                 <option value="3" selected="">Optical Shop</option>
                 <option value="1">Other Shop - coming soon</option>
@@ -25,29 +25,29 @@ export default function Settings() {
           </tr>
           <tr>
             <td>Owner Name</td>
-            <td><input class="form-control" type="text" value="Ram Pradhan" /></td>
+            <td><input className="form-control" type="text" value="Ram Pradhan" /></td>
           </tr>
           <tr>
             <td>Phone Number</td>
-            <td><input class="form-control" type="text" value="3652458942" /></td>
+            <td><input className="form-control" type="text" value="3652458942" /></td>
           </tr>
           <tr>
             <td>Email Address</td>
-            <td><input class="form-control" type="text" value="vicky@gmail.com" /></td>
+            <td><input className="form-control" type="text" value="vicky@gmail.com" /></td>
           </tr>
           <tr>
             <td>Business Address</td>
-            <td><input class="form-control" type="text" value="Angul, Odisha, India" /></td>
+            <td><input className="form-control" type="text" value="Angul, Odisha, India" /></td>
           </tr>
           <tr>
             <td>Shop Logo</td>
-            <td><input type="file" class="form-control" id="inputGroupFile04" aria-describedby="inputGroupFileAddon04"
+            <td><input type="file" className="form-control" id="inputGroupFile04" aria-describedby="inputGroupFileAddon04"
                 aria-label="Upload" /></td>
           </tr>
           <tr>
             <td></td>
             <td>
-              <button class="btn btn-primary">Update</button>
+              <button className="btn btn-primary">Update</button>
             </td>
           </tr>
         </tbody>
@@ -55,15 +55,15 @@ export default function Settings() {
     </div>
 
       <h6>Tax</h6>
-      <div class="apple-table-responsive">
-      <table class="table apple-table">
+      <div className="apple-table-responsive">
+      <table className="table apple-table">
         <tbody>
           <tr>
             <td width="25%">Enable GST</td>
             <td width="75%">
-              <div class="form-check form-switch">
-                <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault" />
-                <label class="form-check-label" for="switchCheckDefault"></label>
+              <div className="form-check form-switch">
+                <input className="form-check-input" type="checkbox" role="switch" id="switchCheckDefault" />
+                <label className="form-check-label" for="switchCheckDefault"></label>
               </div>
             </td>
           </tr>
@@ -71,7 +71,7 @@ export default function Settings() {
           <tr>
             <td>Default Tax Rate</td>
             <td>
-              <select class="form-select" aria-label="Default select example">
+              <select className="form-select" aria-label="Default select example">
                 <option value="1" selected>0%</option>
                 <option value="2">5%</option>
                 <option value="3">12%</option>
@@ -83,22 +83,22 @@ export default function Settings() {
           <tr>
             <td>Tax Calculation</td>
             <td>
-              <div class="form-check form-check-inline">
-                <input class="form-check-input" type="radio" name="inlineRadioOptions" id="inlineRadio1"
+              <div className="form-check form-check-inline">
+                <input className="form-check-input" type="radio" name="inlineRadioOptions" id="inlineRadio1"
                   value="option1" />
-                <label class="form-check-label" for="inlineRadio1">Inclusive</label>
+                <label className="form-check-label" for="inlineRadio1">Inclusive</label>
               </div>
-              <div class="form-check form-check-inline">
-                <input class="form-check-input" type="radio" name="inlineRadioOptions" id="inlineRadio2"
+              <div className="form-check form-check-inline">
+                <input className="form-check-input" type="radio" name="inlineRadioOptions" id="inlineRadio2"
                   value="option2" />
-                <label class="form-check-label" for="inlineRadio2">Exclusive</label>
+                <label className="form-check-label" for="inlineRadio2">Exclusive</label>
               </div>
             </td>
           </tr>
           <tr>
             <td></td>
             <td>
-              <button class="btn btn-primary">Update</button>
+              <button className="btn btn-primary">Update</button>
             </td>
           </tr>
         </tbody>
@@ -106,25 +106,25 @@ export default function Settings() {
     </div>
 
       <h6>Invoice</h6>
-      <div class="apple-table-responsive">
-      <table class="table apple-table">
+      <div className="apple-table-responsive">
+      <table className="table apple-table">
         <tbody>
           <tr>
             <td width="25%">Invoice Prefix</td>
             <td width="75%">
-              <input type="text" class="form-control" />
+              <input type="text" className="form-control" />
             </td>
           </tr>
           <tr>
             <td>Invoice Number Start</td>
             <td>
-              <input type="number" class="form-control" />
+              <input type="number" className="form-control" />
             </td>
           </tr>
           <tr>
             <td>Invoice Paper Size</td>
             <td>
-              <select class="form-select" aria-label="Default select example">
+              <select className="form-select" aria-label="Default select example">
                 <option value="1" selected>A4</option>
               </select>
             </td>
@@ -132,7 +132,7 @@ export default function Settings() {
           <tr>
             <td>Invoice Template</td>
             <td>
-              <select class="form-select" aria-label="Default select example">
+              <select className="form-select" aria-label="Default select example">
                 <option value="1" selected>Design 1</option>
                 <option value="2" selected>Design 2</option>
               </select>
@@ -141,13 +141,13 @@ export default function Settings() {
           <tr>
             <td>Invoice Footer</td>
             <td>
-              <textarea class="form-control"></textarea>
+              <textarea className="form-control"></textarea>
             </td>
           </tr>
           <tr>
             <td></td>
             <td>
-              <button class="btn btn-primary">Update</button>
+              <button className="btn btn-primary">Update</button>
             </td>
           </tr>
         </tbody>
@@ -155,13 +155,13 @@ export default function Settings() {
     </div>
 
       <h6>Preferences</h6>
-      <div class="apple-table-responsive">
-      <table class="table apple-table">
+      <div className="apple-table-responsive">
+      <table className="table apple-table">
         <tbody>
           <tr>
             <td width="25%">Currency</td>
             <td width="75%">
-              <select class="form-select" aria-label="Default select example">
+              <select className="form-select" aria-label="Default select example">
                 <option value="1" selected>INR (₹)</option>
               </select>
             </td>
@@ -169,7 +169,7 @@ export default function Settings() {
           <tr>
             <td>Date Format</td>
             <td>
-              <select class="form-select" aria-label="Default select example">
+              <select className="form-select" aria-label="Default select example">
                 <option value="1" selected>DD/MM/YYYY</option>
               </select>
             </td>
@@ -177,7 +177,7 @@ export default function Settings() {
           <tr>
             <td>Language</td>
             <td>
-              <select class="form-select" aria-label="Default select example">
+              <select className="form-select" aria-label="Default select example">
                 <option value="1" selected>English</option>
               </select>
             </td>
@@ -186,7 +186,7 @@ export default function Settings() {
           <tr>
             <td></td>
             <td>
-              <button class="btn btn-primary">Update</button>
+              <button className="btn btn-primary">Update</button>
             </td>
           </tr>
         </tbody>
