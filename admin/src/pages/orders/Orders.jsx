@@ -45,7 +45,18 @@ export default function Orders() {
                   <td>₹4000</td>
                   <td>21 Jan 2027</td>
                   <td>In Progress</td>
-                  <td><i className="bi bi-three-dots"></i></td>
+                  <td>
+                    <div className='dropdown apple-more-dropdown'>
+                    <button class="btn btn-link  p-0" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                      <i className="bi bi-three-dots"></i>
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </div>
+                  </td>
                 </tr>
                 <tr>
                   <td>
@@ -61,7 +72,18 @@ export default function Orders() {
                   <td>₹3000</td>
                   <td>21 Jan 2027</td>
                   <td>Ready</td>
-                  <td><i className="bi bi-three-dots"></i></td>
+                  <td>
+                    <div className='dropdown apple-more-dropdown'>
+                    <button class="btn btn-link  p-0" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                      <i className="bi bi-three-dots"></i>
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </div>
+                  </td>
                 </tr>
                 <tr>
                   <td>
@@ -77,7 +99,18 @@ export default function Orders() {
                   <td>₹3000</td>
                   <td>21 Jan 2027</td>
                   <td>Delivered</td>
-                  <td><i className="bi bi-three-dots"></i></td>
+                  <td>
+                    <div className='dropdown apple-more-dropdown'>
+                    <button class="btn btn-link  p-0" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                      <i className="bi bi-three-dots"></i>
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </div>
+                  </td>
                 </tr>
               </tbody>
             </table>

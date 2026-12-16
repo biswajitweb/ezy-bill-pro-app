@@ -36,7 +36,18 @@ export default function Customers() {
             <td>₹4,450</td>
             <td>₹550</td>
             <td>1 Jan 2027</td>
-            <td><i className="bi bi-three-dots"></i></td>
+            <td>
+              <div className='dropdown apple-more-dropdown'>
+                    <button class="btn btn-link  p-0" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                      <i className="bi bi-three-dots"></i>
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </div>
+            </td>
           </tr>
           <tr>
             <td>
@@ -48,7 +59,18 @@ export default function Customers() {
             <td>₹2,450</td>
             <td>₹850</td>
             <td>5 Feb 2027</td>
-            <td><i className="bi bi-three-dots"></i></td>
+            <td>
+              <div className='dropdown apple-more-dropdown'>
+                    <button class="btn btn-link  p-0" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                      <i className="bi bi-three-dots"></i>
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </div>
+            </td>
           </tr>
           <tr>
             <td>Neha Gupta</td>
@@ -58,7 +80,18 @@ export default function Customers() {
             <td>₹2,450</td>
             <td>₹850</td>
             <td>7 Mar 2027</td>
-            <td><i className="bi bi-three-dots"></i></td>
+            <td>
+              <div className='dropdown apple-more-dropdown'>
+                    <button class="btn btn-link  p-0" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                      <i className="bi bi-three-dots"></i>
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </div>
+            </td>
           </tr>
         </tbody>
       </table>

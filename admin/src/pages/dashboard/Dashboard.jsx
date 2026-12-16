@@ -52,7 +52,18 @@ export default function Dashboard() {
               <td>11 Dec</td>
               <td>₹3,500</td>
               <td>Partial</td>
-              <td><i class="bi bi-three-dots"></i></td>
+              <td>
+                <div className='dropdown apple-more-dropdown'>
+                    <button class="btn btn-link  p-0" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                      <i className="bi bi-three-dots"></i>
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </div>
+              </td>
             </tr>
           </tbody>
         </table>
