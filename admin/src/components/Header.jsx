@@ -10,7 +10,9 @@ export default function Header() {
     const location = useLocation();
     const pathName =  location?.pathname;
     /** Get mmenu title from path name */
-    const menuTitle = adminMenu.find( item => item.path === pathName)?.title || "Dashboard";
+    const menuTitle = adminMenu.find( 
+        item => item.path === pathName 
+        || pathName.startsWith(`${item.path}/`))?.title || "Dashboard";
     useEffect(()=>{
         const handleClickOutside = (event) => {
             if (dropdownRef.current &&!dropdownRef.current.contains(event.target)) {

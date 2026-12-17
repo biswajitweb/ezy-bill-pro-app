@@ -9,6 +9,7 @@ const Customers = lazy(()=>import("../pages/customers/Customers"));
 const Bills = lazy(()=>import("../pages/bills/Bills"));
 const Reports = lazy(()=>import("../pages/reports/Reports"));
 const Settings = lazy(()=>import("../pages/settings/Settings"));
+const AddProduct = lazy(()=>import("../pages/products/AddProduct"));
 
 const adminRoutes = [
     {
@@ -45,6 +46,10 @@ const adminRoutes = [
             {
                 path: '/settings',
                 element: <Settings />
+            },
+            {
+                path :"/products/add",
+                element : <AddProduct/>
             }
         ]
     }

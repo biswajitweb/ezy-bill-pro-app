@@ -1,6 +1,7 @@
 import React, { lazy, useState } from 'react'
 import allTabs from '../../config/allTabs'
 const CommonTabs = lazy(()=>import("../../components/CommonTabs"));
+const CommonButton = lazy(()=>import("../../components/CommonButton"));
 
 export default function Products() {
     const [activeTab, setActiveTab] = useState("all");
@@ -9,7 +10,9 @@ export default function Products() {
         <>
           <div className="d-flex justify-content-between">
           <h6>Products</h6>
-            <button type="button" className="btn btn-primary" onclick="window.location.href='add-new-product.html'"> Add Product</button>
+            <CommonButton to="/products/add">
+              Add Product
+            </CommonButton>
           </div>
           <CommonTabs
               tabs={productsTabs}
