@@ -67,7 +67,12 @@ export default function Settings() {
               </div>
             </td>
           </tr>
-
+          <tr>
+            <td width="25%">GST Number</td>
+            <td width="75%">
+              <input class="form-control" type="text" />
+            </td>
+          </tr>
           <tr>
             <td>Default Tax Rate</td>
             <td>

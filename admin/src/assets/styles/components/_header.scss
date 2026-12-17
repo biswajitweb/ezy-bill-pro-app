@@ -8,6 +8,10 @@
   border-bottom: 1px solid #ddd;
   position: relative;
   z-index: 3;
+[data-bs-theme="dark"] & {
+    background-color: #17191f;
+    border-color: #354467;
+  }
   @media (max-width: 767px) {
 
         grid-area: header-content;

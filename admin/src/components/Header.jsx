@@ -31,7 +31,11 @@ export default function Header() {
                 <div className='header-left'>
                     {menuTitle}
                 </div>
-                <div className='header-right'>
+                <div className='header-right d-flex align-items-center'>
+                    <button className='btn btn-light btn-light-dark'>
+                        <i class="bi bi-moon"></i>
+                        <i class="bi bi-sun"></i>
+                    </button>
                     <div className="k-my-account dropdown" ref={dropdownRef}>
                         <button 
                             className="k-user-btn" 
