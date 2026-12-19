@@ -1,0 +1,88 @@
+html {
+    scroll-behavior: smooth;
+}
+.banner-style-one-content ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    color: #68e39a;
+}
+.highlights-section{
+    background-color: #1a1c21;
+    padding: 30px 0 0 0;
+}
+.highlights-section h4,
+.highlights-section p{
+    color: #fff;
+}
+
+.apple-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    border: 1px solid #e5e5e7;
+    border-radius: 12px;
+    overflow: hidden;
+    color: #1d1d1f;
+}
+.apple-table thead th {
+    background: #f5f5f7;
+    color: #6e6e73;
+    font-weight: 600;
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e7;
+    white-space: nowrap;
+}
+.apple-table tbody td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e5e5e7;
+    vertical-align: middle;
+    background: #ffffff;
+}
+.apple-table tbody tr:last-child td {
+    border-bottom: none;
+}
+.apple-table tbody tr:hover td {
+    background: #f9f9fb;
+    transition: background 0.2s ease;
+}
+.apple-table-responsive {
+    border-radius: 12px;
+    overflow-x: auto;
+}
+@media (max-width: 768px) {
+    .apple-table {
+        font-size: 13px;
+    }
+
+    .apple-table thead th,
+    .apple-table tbody td {
+        padding: 12px;
+    }
+}
+
+.plan-feature-section{
+    background-color: #f0effd;
+    padding-bottom: 100px;
+}
+.plan-feature-section h2{
+    text-align: center;
+    font-size: 40px;
+}
+
+.faq-style-one-area{
+    background-color: #fff;
+}
+.request-demo-area{
+    background-color: #fff;
+}
+
+.contact-area  .title{
+    color: #fff;
+}
+.contact-area  p{
+    color: #fff;
+}
