@@ -8,6 +8,11 @@ html {
     margin-top: 20px;
     color: #68e39a;
 }
+.banner-style-one-content .sub-title{
+    font-size: 15px;
+    color: #FFC107 !important;
+    text-transform: none;
+}
 .highlights-section{
     background-color: #1a1c21;
     padding: 30px 0 0 0;
@@ -85,4 +90,12 @@ html {
 }
 .contact-area  p{
     color: #fff;
+}
+
+.contact-area{
+    padding-top: 100px;
+}
+.faq-style-one-area{
+    padding-top: 100px;
+    padding-bottom: 100px;
 }

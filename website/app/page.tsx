@@ -6,24 +6,9 @@ export default function Home() {
 
    <div className="back-to-top-wrapper">
         <button id="back_to_top" type="button" className="back-to-top-btn">
-            <i className="fas fa-arrow-up"></i>
+            <i className="bi bi-arrow-up"></i>
         </button>
     </div>
-
-    {/* <div id="preloader">
-        <div className="hexus-loader-inner">
-           <div className="hexus-loader">
-              <span className="hexus-loader-item"></span>
-              <span className="hexus-loader-item"></span>
-              <span className="hexus-loader-item"></span>
-              <span className="hexus-loader-item"></span>
-              <span className="hexus-loader-item"></span>
-              <span className="hexus-loader-item"></span>
-              <span className="hexus-loader-item"></span>
-              <span className="hexus-loader-item"></span>
-           </div>
-        </div>
-     </div> */}
 
     <header id="Header">
         <nav className="navbar mobile-sidenav navbar-box navbar-default validnavs navbar-sticky no-background navbar-fixed">
@@ -62,7 +47,6 @@ export default function Home() {
                         <li><a href="#Solution">Solutions</a></li>
                         <li><a href="#About">How It Works</a></li>
                         <li><a href="#Pricing">Pricing</a></li>
-                        <li><a href="#About">About</a></li>
                         <li><a href="#Contact">Contact</a></li>
                     </ul>
                 </div>
@@ -145,17 +129,10 @@ export default function Home() {
                             <li><a href="#"><i className="fab fa-behance"></i></a></li>
                         </ul>
                     </div>
-
                 </div>
-
-
             </div>
-
             <div className="overlay-screen"></div>
-
-
         </nav>
-
     </header>
 
     <div id="Hero" className="banner-style-one bg-dark text-light bg-dark bg-cover" style={{ backgroundImage: "url('/assets/img/shape/1.jpg')" }}>
@@ -171,7 +148,7 @@ export default function Home() {
                         <p>Create bills, manage products, track inventory and monitor sales with one easy-to-use business management solution.</p>
                         <div className="btn-flex mt-30">
                             <a href="contact-us.html" className="btn btn-style-one light">Explore Features</a>
-                            <a href="contact-us.html" className="btn btn-style-one">Start Free - ₹0 Forever <i className="fas fa-arrow-right"></i></a>
+                            <a href="contact-us.html" className="btn btn-style-one">Start Free - &#8377;0 Forever <i className="bi bi-arrow-right"></i></a>
                         </div>
                         <ul>
                             <li>- No Credit Card Required</li>
@@ -220,7 +197,7 @@ export default function Home() {
         <div className="container">
             <div className="feature-style-one-items">
                 <div className="row">
-                    <div className="col-lg-7 mx-auto">
+                    <div className="col-lg-10 mx-auto">
                         <div className="top-info text-center">
                             <div className="title split-text">Simplifying Billing for Every Business</div>
                         </div>
@@ -228,7 +205,7 @@ export default function Home() {
                 </div>
                 <div className="feature-one-contents">
                     <div className="row">
-                        <div className="col-xl-7">
+                        <div className="col-xl-6">
                             <div className="card-items">
                                 <div className="user-card-item bg-dark text-light fade-amin-item" style={{ backgroundImage: "url('/assets/img/shape/6.jpg')" }}>
                                     <div className="progressbar">
@@ -268,12 +245,12 @@ export default function Home() {
                                                 <p>Track your business.</p>
                                             </li>
                                         </ul>
-                                        <a href="contact-us.html" className="btn btn-style-one">Start Free <i className="bi bi-arrow-right"></i></a>
+                                        <a href="contact-us.html" className="btn btn-style-one">Start Free - &#8377;0 Forever <i className="bi bi-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <div className="col-xl-5 mt-md-30 mt-xs-30">
+                        <div className="col-xl-6 mt-md-30 mt-xs-30">
                             <div className="feature-carousel bg-dark text-light swiper fade-amin-item" data-delay="0.2">
 
                                 <div className="swiper-wrapper">
@@ -358,7 +335,7 @@ export default function Home() {
                             <span className="sub-title fade-amin-item">Software Features</span>
                             <h2 className="split-text">Everything You Need to Manage Your Shop</h2>
                             <div className="fade-amin-item" data-delay="0.4">
-                                <a href="#Contact" className="btn btn-style-one mt-25">Start Free <i className="fas fa-arrow-right"></i></a>
+                                <a href="#Contact" className="btn btn-style-one mt-25">Start Free - &#8377;0 Forever <i className="bi bi-arrow-right"></i></a>
                             </div>
                         </div>
                         <img src="/assets/img/shape/direction-right.png" alt="Image Not Found" />
@@ -396,9 +373,9 @@ export default function Home() {
                 <div className="row">
                     <div className="col-xl-4">
                         <div className="process-heading">
-                            <div className="sub-title fade-amin-item">Start Free</div>
                             <div className="title split-text">Our Billing Solutions</div>
                             <div className="fade-amin-item"><p>Three billing solutions in one platform</p></div>
+                            <a href="#Contact" className="btn btn-style-one mt-25">Start Free - &#8377;0 Forever <i className="bi bi-arrow-right"></i></a>
                         </div>
                     </div>
                     <div className="col-xl-7 offset-xl-1">
@@ -543,14 +520,14 @@ export default function Home() {
         <div className="container">
             <div className="site-heading text-center">
                 <div className="row">
-                    <div className="col-lg-8 mx-auto">
+                    <div className="col-lg-10 mx-auto">
                         <h6>Who Can Use eBillNext?</h6>
-                        <div className="title split-text">One Billing Solution for Different Businesses</div>
+                        <div className="title split-text">One flexible billing platform for different types of shops.</div>
                         <ul className="fun-fact-style-two mt-50">
                             <li>
                                 <div className="js-counter">1.1K</div>
                                 <h4>Active Clients</h4>
-                                <p>We have over 28,000 active clients, <br /> who are our pride.</p>
+                                <p>We have over 1280 active clients, <br /> who are our pride.</p>
                             </li>
                             <li>
                                 <div className="js-counter">4.7</div>
@@ -642,7 +619,7 @@ export default function Home() {
     <div id="Pricing" className="pricing-style-one-area default-padding bottom-less bg-gray">
         <div className="container">
             <div className="row">
-                <div className="col-lg-7 mx-auto">
+                <div className="col-lg-10 mx-auto">
                     <div className="site-heading text-center">
                         <span className="sub-title fade-amin-item">Start Free. Upgrade When Your Business Grows.</span>
                         <div className="title split-text">Simple Pricing for Every Business</div>
@@ -661,7 +638,7 @@ export default function Home() {
                                 <span>Monthly</span>
                             </button>
                             <button className="nav-link" id="nav-id-2" data-bs-toggle="tab" data-bs-target="#tab2" type="button" role="tab" aria-controls="tab2" aria-selected="false">
-                                <span>Yearly</span>
+                                <span>One-time</span>
                             </button>
                         </div>
 
@@ -807,6 +784,11 @@ export default function Home() {
                             </div>
 
                         </div>
+                        <div className="row">
+                            <div className="col-lg-12 text-center">
+                                All paid subscriptions are manually renewable. No automatic payments.
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -818,8 +800,15 @@ export default function Home() {
     <section id="Comparison" className="plan-feature-section">
         <div className="container">
             <div className="row">
+                <div className="col-lg-10 mx-auto">
+                    <div className="site-heading text-center">
+                        <span className="sub-title fade-amin-item">Start Free. Upgrade When Your Business Grows.</span>
+                        <div className="title split-text">Plan Comparison</div>
+                    </div>
+                </div>
+            </div>
+            <div className="row">
                 <div className="col-md-12">
-                    <h2>Plan Comparison</h2>
                     <div className="apple-table-responsive">
                         <table className="table apple-table">
                             <thead className="table-light">
@@ -887,117 +876,7 @@ export default function Home() {
         </div>
     </section>
 
-    <div id="Contact" className="contact-area overflow-hidden default-padding-bottom pt-240 pt-md-110 pt-xs-70" style={{ backgroundImage: "url('/assets/img/shape/9.jpg')" }}>
-        <div className="container">
-            <div className="contact-form-heading mb-80 mb-md-50 mb-xs-40">
-                <div className="row">
-                    <div className="col-lg-12">
-                        <div className="title split-text">Let's Talk About Your Business</div>
-                        <p>Need help choosing a plan or looking for customized billing software? Get in touch with our team. </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div className="container">
-            <div className="row">
-                <div className="col-lg-5 pr-80 pr-md-15 pr-xs-15">
-                    <div className="contact-style-two-info fade-amin-item" data-delay="0.5">
-                        <ul>
-                            <li>
-                                <div className="icon">
-                                    <i className="bi bi-envelope-open"></i>
-                                </div>
-                                <div className="info">
-                                    <h2>Email address</h2>
-                                    <a href="mailto:support@axten.com">contact@ebillnext.com</a>
-                                </div>
-                            </li>
-                            <li>
-                                <div className="icon">
-                                    <i className="bi bi-whatsapp"></i>
-                                </div>
-                                <div className="content">
-                                    <h2>Whatsapp/Phone</h2>
-                                    <a href="#">1234567890</a>
-                                </div>
-                            </li>
-                            <li>
-                                <div className="icon">
-                                    <i className="bi bi-geo-alt-fill"></i>
-                                </div>
-                                <div className="info">
-                                    <h2>Business Location</h2>
-                                    <p>101, DLF Cyber City, Bhubaneswar</p>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div className="col-lg-7">
-                    <form action="#" className="contact-form-style-two fade-amin-item" data-delay="0.7">
-                        <div className="row">
-                            <div className="col-lg-12">
-                                <div className="form-group">
-                                    <input className="form-control" id="name" name="name" placeholder="Full Name" type="text" />
-                                    <span className="alert-error"></span>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="row">
-                            <div className="col-lg-6">
-                                <div className="form-group">
-                                    <input className="form-control" id="email" name="email" placeholder="Email Address*" type="email" />
-                                    <span className="alert-error"></span>
-                                </div>
-                            </div>
-                            <div className="col-lg-6">
-                                <div className="form-group">
-                                    <input className="form-control" id="phone" name="phone" placeholder="Phone Number" type="text" />
-                                    <span className="alert-error"></span>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="row">
-                            <div className="col-lg-12">
-                                <div className="form-group">
-                                    <select className="form-select" aria-label="Default select example">
-                                        <option selected>Select a Plan</option>
-                                        <option value="1">Starter </option>
-                                        <option value="2">Professional </option>
-                                        <option value="3">Industry </option>
-                                        <option value="4">Enterprise </option>
-                                    </select>
-                                    <span className="alert-error"></span>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="row">
-                            <div className="col-lg-12">
-                                <div className="form-group comments">
-                                    <textarea className="form-control" id="comments" name="comments" placeholder="Tell Us About Your Requirements"></textarea>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="row">
-                            <div className="col-lg-12">
-                                <button className="btn btn-style-one circle" type="submit" name="submit" id="submit">
-                                    Submit Enquiry
-                                </button>
-                            </div>
-                        </div>
-
-                        <div className="col-lg-12 alert-notification">
-                            <div id="message" className="alert-msg"></div>
-                        </div>
-                    </form>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-    <div id="Faq" className="faq-style-one-area default-padding-bottom pt-230 pt-md-110 pt-xs-70">
+    <div id="Faq" className="faq-style-one-area default-padding-bottom">
         <div className="container">
             <div className="row">
                 <div className="col-xl-4 col-lg-5">
@@ -1157,11 +1036,122 @@ export default function Home() {
                                 <li>No credit card.</li>
                                 <li>No subscription and no expiry.</li>
                             </ul>
-                            <a href="#" className="btn btn-style-one light mt-30">Start Free - ₹0 Forever</a>
+                            <a href="#Contact" className="btn btn-style-one light mt-30">Start Free - &#8377;0 Forever <i className="bi bi-arrow-right"></i></a>
                             <p className="mt-4 opacity-50">Upgrade whenever your business grows.</p>
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Contact" className="contact-area overflow-hidden default-padding-bottom pt-md-110 pt-xs-70" style={{ backgroundImage: "url('/assets/img/shape/9.jpg')" }}>
+        <div className="container">
+            <div className="contact-form-heading mb-80 mb-md-50 mb-xs-40">
+                <div className="row">
+                    <div className="col-lg-12">
+                        <div className="title split-text">Let's Talk About Your Business</div>
+                        <p>Need help choosing a plan or looking for customized billing software? Get in touch with our team. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div className="container">
+            <div className="row">
+                <div className="col-lg-5 pr-80 pr-md-15 pr-xs-15">
+                    <div className="contact-style-two-info fade-amin-item" data-delay="0.5">
+                        <ul>
+                            <li>
+                                <div className="icon">
+                                    <i className="bi bi-envelope-open"></i>
+                                </div>
+                                <div className="info">
+                                    <h2>Email address</h2>
+                                    <a href="mailto:support@axten.com">contact@ebillnext.com</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div className="icon">
+                                    <i className="bi bi-whatsapp"></i>
+                                </div>
+                                <div className="content">
+                                    <h2>Whatsapp/Phone</h2>
+                                    <a href="#">1234567890</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div className="icon">
+                                    <i className="bi bi-geo-alt-fill"></i>
+                                </div>
+                                <div className="info">
+                                    <h2>Business Location</h2>
+                                    <p>101, DLF Cyber City, Bhubaneswar</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div className="col-lg-7">
+                    <form action="#" className="contact-form-style-two fade-amin-item" data-delay="0.7">
+                        <div className="row">
+                            <div className="col-lg-12">
+                                <div className="form-group">
+                                    <input className="form-control" id="name" name="name" placeholder="Full Name" type="text" />
+                                    <span className="alert-error"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="row">
+                            <div className="col-lg-6">
+                                <div className="form-group">
+                                    <input className="form-control" id="email" name="email" placeholder="Email Address*" type="email" />
+                                    <span className="alert-error"></span>
+                                </div>
+                            </div>
+                            <div className="col-lg-6">
+                                <div className="form-group">
+                                    <input className="form-control" id="phone" name="phone" placeholder="Phone Number" type="text" />
+                                    <span className="alert-error"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="row">
+                            <div className="col-lg-12">
+                                <div className="form-group">
+                                    <div className="form-group">
+                                              <select className="form-select" aria-label="Default select example" defaultValue="">
+                                                  <option value="" disabled>Select a Plan</option>
+                                                  <option value="1">Starter</option>
+                                                  <option value="2">Professional</option>
+                                                  <option value="3">Industry</option>
+                                              </select>
+                                          </div>
+                                    <span className="alert-error"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="row">
+                            <div className="col-lg-12">
+                                <div className="form-group comments">
+                                    <textarea className="form-control" id="comments" name="comments" placeholder="Tell Us About Your Requirements"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="row">
+                            <div className="col-lg-12">
+                                <button className="btn btn-style-one circle" type="submit" name="submit" id="submit">
+                                    Submit Enquiry
+                                </button>
+                            </div>
+                        </div>
+
+                        <div className="col-lg-12 alert-notification">
+                            <div id="message" className="alert-msg"></div>
+                        </div>
+                    </form>
+                </div>
+
             </div>
         </div>
     </div>
@@ -1176,13 +1166,13 @@ export default function Home() {
                         </div>
                         <ul className="social-style-two">
                             <li>
-                                <a href="#"><i class="bi bi-facebook"></i> Facebook</a>
+                                <a href="www.facebook.com" target="_blank"><i className="bi bi-facebook"></i> Facebook</a>
                             </li>
                             <li>
-                                <a href="#"><i class="bi bi-instagram"></i> Instagram</a>
+                                <a href="www.instagram.com" target="_blank"><i className="bi bi-instagram"></i> Instagram</a>
                             </li>
                             <li>
-                                <a href="#"><i class="bi bi-youtube"></i> Youtube</a>
+                                <a href="www.youtube.com" target="_blank"><i className="bi bi-youtube"></i> Youtube</a>
                             </li>
                         </ul>
                     </div>
@@ -1194,7 +1184,6 @@ export default function Home() {
         <div className="container">
             <div className="f-items">
                 <div className="row">
-                   
                     <div className="col-lg-4 col-md-12 footer-item mt-50">
                         <div className="f-item about">
                             <div className="content">
@@ -1214,21 +1203,11 @@ export default function Home() {
                         <div className="f-item link">
                             <h2 className="widget-title">Quick Links</h2>
                             <ul className="useful-link">
-                                <li>
-                                    <a href="about-us.html">Home</a>
-                                </li>
-                                <li>
-                                    <a href="faq.html">About Us</a>
-                                </li>
-                                <li>
-                                    <a href="help.html">Features</a>
-                                </li>
-                                <li>
-                                    <a href="pricing.html">Pricing</a>
-                                </li>
-                                <li>
-                                    <a href="about-us.html">Contact & Support</a>
-                                </li>
+                                <li><a href="#Header">Home</a></li>
+                                <li><a href="#About">About Us</a></li>
+                                <li><a href="#Feature">Features</a></li>
+                                <li><a href="#Pricing">Pricing</a></li>
+                                <li><a href="#Contact">Contact</a></li>
                             </ul>
                         </div>
                     </div>
@@ -1236,27 +1215,17 @@ export default function Home() {
                         <div className="f-item link">
                             <h2 className="widget-title">Our Solutions</h2>
                             <ul className="useful-link">
-                                <li>
-                                    <a href="about-us.html">Quick Billing</a>
-                                </li>
-                                <li>
-                                    <a href="faq.html">Product Billing</a>
-                                </li>
-                                <li>
-                                    <a href="help.html">Optical Billing</a>
-                                </li>
-                                <li>
-                                    <a href="pricing.html">Enterprise Software</a>
-                                </li>
+                                <li><a href="#Solution">Quick Billing</a></li>
+                                <li><a href="#Solution">Product Billing</a></li>
+                                <li><a href="#Solution">Optical Billing</a></li>
+                                <li><a href="#Solution">Enterprise Software</a></li>
                             </ul>
                         </div>
                     </div>
                      <div className="col-lg-4 col-md-6 footer-item mt-50">
                         <div className="f-item contact">
                             <h2 className="widget-title">Contact Info</h2>
-                            <p>
-                                101, DLF Cyber City, Bhubaneswar
-                            </p>
+                            <p>101, DLF Cyber City, Bhubaneswar</p>
                             <ul className="contact-list">
                                 <li>
                                     <h3>Email:</h3>
@@ -1269,11 +1238,8 @@ export default function Home() {
                             </ul>
                         </div>
                     </div>
-                            </div>
                     </div>
-                
-                   
-
+                    </div>
                 </div>
             </div>
         </div>
@@ -1282,7 +1248,7 @@ export default function Home() {
             <div className="container">
                 <div className="row">
                     <div className="col-lg-6">
-                        <p>&copy; Copyright 2026. All Rights Reserved by <a href="#">eBillNext</a></p>
+                        <p>&copy; Copyright 2027. All Rights Reserved by <a href="#">eBillNext</a></p>
                     </div>
                     <div className="col-lg-6 text-end">
                         <ul className="link-list">
