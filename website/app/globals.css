@@ -1,10 +1,12 @@
-@import "./styles/animate.min.css";
-@import "./styles/bootstrap.min.css";
-@import "./styles/helper.css";
-@import "./styles/magnific-popup.css";
-@import "./styles/style.css";
-@import "./styles/swiper-bundle.min.css";
-@import "./styles/unit-test.css";
-@import "./styles/validnavs.css";
-@import "./styles/validthemes-icons.css";
 @import "./styles/custom.css";
+@import "./styles/bootstrap.min.css";
+@import "./styles/style.css";
+@import "./styles/validnavs.css";
+/* @import "./styles/animate.min.css"; */
+/* @import "./styles/helper.css"; */
+/* @import "./styles/magnific-popup.css"; */
+
+/* @import "./styles/swiper-bundle.min.css"; */
+/* @import "./styles/unit-test.css"; */
+
+/* @import "./styles/validthemes-icons.css"; */

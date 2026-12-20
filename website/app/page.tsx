@@ -12,24 +12,12 @@ export default function Home() {
 
     <header id="Header">
         <nav className="navbar mobile-sidenav navbar-box navbar-default validnavs navbar-sticky no-background navbar-fixed">
-            <div className="top-search">
-                <div className="container-xl">
-                    <div className="input-group">
-                        <span className="input-group-addon"><i className="fa fa-search"></i></span>
-                        <input type="text" className="form-control" placeholder="Search" />
-                        <span className="input-group-addon close-search"><i className="fa fa-times"></i></span>
-                    </div>
-                </div>
-            </div>
-
             <div className="container nav-box d-flex justify-content-between align-items-center">
-
-
                 <div className="navbar-header">
                     <button type="button" className="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
-                        <i className="fa fa-bars"></i>
+                        <i className="bi bi-list"></i>
                     </button>
-                    <a className="navbar-brand" href="index.html">
+                    <a className="navbar-brand" href="/">
                         <img src="/assets/img/logo-light.png" className="logo logo-display" alt="Logo" />
                         <img src="/assets/img/logo.png" className="logo logo-scrolled" alt="Logo" />
                     </a>
@@ -39,7 +27,7 @@ export default function Home() {
 
                     <img src="/assets/img/logo.png" alt="Logo" />
                     <button type="button" className="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
-                        <i className="fa fa-times"></i>
+                        <i className="bi bi-x-lg"></i>
                     </button>
 
                     <ul className="nav navbar-nav navbar-center" data-in="fadeInDown" data-out="fadeOutUp">
@@ -88,19 +76,19 @@ export default function Home() {
                                 <li>
                                     <div className="content">
                                         <p>Address</p>
-                                        <strong>California, TX 70240</strong>
+                                        <strong>101, DLF Cyber City, Bhubaneswar</strong>
                                     </div>
                                 </li>
                                 <li>
                                     <div className="content">
                                         <p>Email</p>
-                                        <strong>support@validtheme.com</strong>
+                                        <strong>contact@ebillnext.com</strong>
                                     </div>
                                 </li>
                                 <li>
                                     <div className="content">
                                         <p>Contact</p>
-                                        <strong>+44-20-7328-4499</strong>
+                                        <strong>9437194371</strong>
                                     </div>
                                 </li>
                             </ul>
@@ -113,7 +101,7 @@ export default function Home() {
                                 <input type="email" placeholder="Enter your e-mail" className="form-control" name="email" />
                                 <span className="input-group-addon">
                                     <button type="submit">
-                                        <i className="fas fa-long-arrow-right"></i>
+                                        <i className="bi bi-arrow-right"></i>
                                     </button>
                                 </span>
                             </div>
@@ -144,15 +132,15 @@ export default function Home() {
                 <div className="col-xl-7 col-lg-6 pr-50 pr-md-15 pr-xs-15">
                     <div className="banner-style-one-content">
                         <span className="sub-title">Start Free. Upgrade When Your Business Grows.</span>
-                        <h2>Simple Billing Software for Every Small Shop</h2>
+                        <h2>Simple Billing Software <span className="line-break">for Every Small Shop</span></h2>
                         <p>Create bills, manage products, track inventory and monitor sales with one easy-to-use business management solution.</p>
                         <div className="btn-flex mt-30">
-                            <a href="contact-us.html" className="btn btn-style-one light">Explore Features</a>
-                            <a href="contact-us.html" className="btn btn-style-one">Start Free - &#8377;0 Forever <i className="bi bi-arrow-right"></i></a>
+                            <a href="#Feature" className="btn btn-style-one light">Explore Features</a>
+                            <a href="#Contact" className="btn btn-style-one">Start Free - &#8377;0 Forever <i className="bi bi-arrow-right"></i></a>
                         </div>
                         <ul>
                             <li>- No Credit Card Required</li>
-                            <li>- Free Plan Forever</li>
+                            <li>- No Autopay</li>
                         </ul>
                     </div>
                 </div>
@@ -172,22 +160,22 @@ export default function Home() {
 
     <section id="Trusted" className="highlights-section">
         <div className="container">
-            <div className="row">
-                <div className="col-md-3">
+            <div className="trusted-row">
+                <div className="trusted-col">
                     <h4>Easy Billing</h4>
                     <p>Generate bills quickly.</p>
                 </div>
-                <div className="col-md-3">
+                <div className="trusted-col">
                     <h4>Stock Management</h4>
                     <p>Manage products and stock.</p>
                 </div>
-                <div className="col-md-3">
+                 <div className="trusted-col">
+                    <h4>Customer Records</h4>
+                    <p>Manage customer details easily.</p>
+                </div>
+                <div className="trusted-col">
                     <h4>Sales Reports</h4>
                     <p>Understand your business.</p>
-                </div>
-                <div className="col-md-3">
-                    <h4>Mobile Friendly</h4>
-                    <p>Use across devices.</p>
                 </div>
             </div>
         </div>
@@ -234,14 +222,14 @@ export default function Home() {
                                         <h4>How eBillNext Works</h4>
                                         <ul>
                                             <li>
-                                                <h5>01. Register</h5>
+                                                <h5>01. Sign Up</h5>
                                                 <p>Create your account.</p>
                                             </li>
                                             <li>
-                                                <h5>02. Create Bills</h5>
+                                                <h5>02. Create Your Bill</h5>
                                                 <p>Choose your billing mode.</p>
                                             </li>
-                                            <li><h5>03. Grow</h5>
+                                            <li><h5>03. Manage Your Shop</h5>
                                                 <p>Track your business.</p>
                                             </li>
                                         </ul>
@@ -252,9 +240,7 @@ export default function Home() {
                         </div>
                         <div className="col-xl-6 mt-md-30 mt-xs-30">
                             <div className="feature-carousel bg-dark text-light swiper fade-amin-item" data-delay="0.2">
-
                                 <div className="swiper-wrapper">
-
                                     <div className="swiper-slide">
                                         <div className="feature-caruosel-item">
                                             <div className="icon">
@@ -270,30 +256,6 @@ export default function Home() {
                                             </ul>
                                         </div>
                                     </div>
-
-                                    <div className="swiper-slide">
-                                        <div className="feature-caruosel-item">
-                                            <div className="icon">
-                                                <img src="/assets/img/icon/video.png" alt="Image Not Found" />
-                                            </div>
-                                            <h4>HD Video Calling</h4>
-                                            <p>
-                                                HD video calling offers clearer, more detailed audio and video, making communication feel more lifelike through high-resolution video.
-                                            </p>
-                                            <ul className="list-style-one">
-                                                <li>Voice/video calls</li>
-                                                <li>Presence indicators</li>
-                                                <li>Message Scheduling</li>
-                                            </ul>
-                                            <a href="services-details.html" className="btn-simple mt-25">
-                                                Read More
-                                                <svg width="23" height="6" viewBox="0 0 23 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                    <path d="M0 4.65967H20L15.6875 0.659668" stroke="white" strokeWidth="1.8" />
-                                                </svg>
-                                            </a>
-                                        </div>
-                                    </div>
-
                                 </div>
                             </div>
                         </div>
@@ -373,8 +335,9 @@ export default function Home() {
                 <div className="row">
                     <div className="col-xl-4">
                         <div className="process-heading">
-                            <div className="title split-text">Our Billing Solutions</div>
-                            <div className="fade-amin-item"><p>Three billing solutions in one platform</p></div>
+                            <div className="sub-title">Choose the Right</div>
+                            <div className="title split-text"> Billing Solution for Your Shop</div>
+                            <div className="fade-amin-item"><p>Whether you need simple billing, product billing or optical billing, eBillNext makes your work easier.</p></div>
                             <a href="#Contact" className="btn btn-style-one mt-25">Start Free - &#8377;0 Forever <i className="bi bi-arrow-right"></i></a>
                         </div>
                     </div>
@@ -383,10 +346,10 @@ export default function Home() {
 
                             <div className="process-style-one-item">
                                 <div className="content">
-                                    <span>01</span>
+                                    <span className="number">1</span>
                                     <div className="info">
+                                        <h6>Starter Plan <span className="badge text-bg-primary">Free</span> </h6>
                                         <h3>Quick Billing</h3>
-                                        <h6>Starter and all paid plans</h6>
                                         <p>Create bills instantly without maintaining a product database.</p>
                                     </div>
                                 </div>
@@ -399,16 +362,16 @@ export default function Home() {
                                     <li>Previous bill history</li>
                                 </ul>
                                 <div className="thumb">
-                                    <img src="/assets/img/illustration/3.jpg" alt="Image Not Found" />
+                                    <img src="/assets/img/illustration/5.jpg" alt="Image Not Found" />
                                 </div>
                             </div>
 
                             <div className="process-style-one-item">
                                 <div className="content">
-                                    <span>02</span>
+                                    <span className="number">2</span>
                                     <div className="info">
+                                        <h6>Professional Plan</h6>
                                         <h3>Product & Inventory Billing</h3>
-                                        <h6>Professional and above</h6>
                                         <p>Manage products, prices, inventory and sales from one place.</p>
                                     </div>
                                 </div>
@@ -421,16 +384,16 @@ export default function Home() {
                                     <li>Customer and sales records</li>
                                 </ul>
                                 <div className="thumb">
-                                    <img src="/assets/img/illustration/4.jpg" alt="Image Not Found" />
+                                    <img src="/assets/img/illustration/5.jpg" alt="Image Not Found" />
                                 </div>
                             </div>
 
                             <div className="process-style-one-item">
                                 <div className="content">
-                                    <span>03</span>
+                                    <span className="number">3</span>
                                     <div className="info">
-                                        <h3>Industry Billing</h3>
                                         <h6>Optical plan</h6>
+                                        <h3>Industry Billing</h3>
                                         <p>Specialized billing and order management for optical shops.</p>
                                     </div>
                                 </div>
@@ -469,10 +432,10 @@ export default function Home() {
         <div className="container">
             <div className="row gutter-md">
                 <div className="col-lg-6">
-                    <div className="card-style-three fade-amin-item">
+                    <div className="card-style-three c-left fade-amin-item" style={{ backgroundImage: "url('/assets/img/shape/3.jpg')" }}>
                         <div className="info">
                             <h6>Subscription</h6>
-                            <h4>SaaS Cloud Edition</h4>
+                            <h3>SaaS Cloud Edition</h3>
                             <p>Access your billing software online without managing your own server.</p>
                             <ul className="list-style-one mb-5">
                                 <li>Online registration and login</li>
@@ -491,10 +454,10 @@ export default function Home() {
                     </div>
                 </div>
                 <div className="col-lg-6">
-                    <div className="card-style-three fade-amin-item">
+                    <div className="card-style-three c-right fade-amin-item">
                         <div className="info">
                             <h6>One-Time Payment</h6>
-                            <h4>Client-Server Edition</h4>
+                            <h3>Client-Server Edition</h3>
                             <p>A customized installation for businesses that need centralized management across multiple branches.</p>
                             <ul className="list-style-one mb-5">
                                 <li>Own database and installation</li>
@@ -520,9 +483,9 @@ export default function Home() {
         <div className="container">
             <div className="site-heading text-center">
                 <div className="row">
-                    <div className="col-lg-10 mx-auto">
-                        <h6>Who Can Use eBillNext?</h6>
-                        <div className="title split-text">One flexible billing platform for different types of shops.</div>
+                    <div className="col-lg-8 mx-auto">
+                        <div className="title split-text">One Software for Different Types of Shops</div>
+                        <p>Manage your shop billing with simple and easy-to-use software.</p>
                         <ul className="fun-fact-style-two mt-50">
                             <li>
                                 <div className="js-counter">1.1K</div>
@@ -621,13 +584,13 @@ export default function Home() {
             <div className="row">
                 <div className="col-lg-10 mx-auto">
                     <div className="site-heading text-center">
-                        <span className="sub-title fade-amin-item">Start Free. Upgrade When Your Business Grows.</span>
+                        <span className="sub-title fade-amin-item">Start with a free plan. Choose a paid plan when you need more features.</span>
                         <div className="title split-text">Simple Pricing for Every Business</div>
                     </div>
                 </div>
             </div>
         </div>
-        <div className="container-fluid">
+        <div className="container">
             <div className="pricing-style-one-items fade-amin-item" data-delay="0.3">
 
                 <div className="row">
@@ -653,13 +616,12 @@ export default function Home() {
                             <div className="tab-pane fade show active" id="tab1" role="tabpanel" aria-labelledby="nav-id-1">
                                 <div className="row">
 
-                                    <div className="col-xl-3 col-lg-6 col-md-6 mb-30">
+                                    <div className="col-xl-4 col-lg-6 col-md-6 mb-30">
                                         <div className="pricing-style-one">
-                                            <h3>Starter</h3>
-                                            <div className="pricing">
-                                                ₹0 <span>/Free </span>
-                                            </div>
-                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="contact-us.html">Get Started Free <i className="fas fa-arrow-right"></i></a>
+                                            <h3>Free</h3>
+                                            <p>Perfect for shops that need simple billing.</p>
+                                            <div className="pricing">₹0 <span>/forever </span></div>
+                                            <div className="punchline">No card. Nothing to cancel.</div>
                                             <ul className="list-style-three">
                                                 <li>No subscription fee</li>
                                                 <li>Quick billing</li>
@@ -668,16 +630,16 @@ export default function Home() {
                                                 <li>Print and download bills</li>
                                                 <li>Previous bill history</li>
                                             </ul>
+                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="#Contact">Get Started Free <i className="fas fa-arrow-right"></i></a>
                                         </div>
                                     </div>
 
-                                    <div className="col-xl-3 col-lg-6 col-md-6 mb-30">
-                                        <div className="pricing-style-one active" style={{ backgroundImage: "url('/assets/img/shape/7.jpg')" }}>
-                                            <h3>Professional</h3>
-                                            <div className="pricing">
-                                                ₹9 <span>/Month </span>
-                                            </div>
-                                            <a className="btn btn-style-one mt-30" href="contact-us.html">Buy Professional Plan <i className="fas fa-arrow-right"></i></a>
+                                    <div className="col-xl-4 col-lg-6 col-md-6 mb-30">
+                                        <div className="pricing-style-one active" style={{ backgroundImage: "url('/assets/img/shape/7-light.jpg')" }}>
+                                            <h3>Smart</h3>
+                                            <p>For shops that manage products and stock.</p>
+                                            <div className="pricing">₹9.00 <span>/Month </span></div>
+                                            <div className="punchline">No autopay. 1-month free trial</div>
                                             <ul className="list-style-three">
                                                 <li>Everything in Starter </li>
                                                 <li>Product management</li>
@@ -686,16 +648,15 @@ export default function Home() {
                                                 <li>Customer records </li>
                                                 <li>Sales reports</li>
                                             </ul>
+                                            <a className="btn btn-style-one mt-30" href="contact-us.html">Buy Professional Plan <i className="fas fa-arrow-right"></i></a>
                                         </div>
                                     </div>
-
-                                    <div className="col-xl-3 col-lg-6 col-md-6 mb-30">
+                                    <div className="col-xl-4 col-lg-6 col-md-6 mb-30">
                                         <div className="pricing-style-one">
                                             <h3>Industry </h3>
-                                            <div className="pricing">
-                                                ₹99 <span>/ Month </span>
-                                            </div>
-                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="contact-us.html">Buy Optical Plan <i className="fas fa-arrow-right"></i></a>
+                                            <p>Specially designed for optical shops.</p>
+                                            <div className="pricing">₹99.00 <span>/ Month </span></div>
+                                            <div className="punchline">No autopay. 1-month free trial</div>
                                             <ul className="list-style-three">
                                                 <li>Everything in Professional </li>
                                                 <li>Frame and sunglasses </li>
@@ -704,16 +665,24 @@ export default function Home() {
                                                 <li>Save customer eye power</li>
                                                 <li>Advance and pending payments</li>
                                             </ul>
+                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="contact-us.html">Buy Optical Plan <i className="fas fa-arrow-right"></i></a>
                                         </div>
                                     </div>
 
-                                    <div className="col-xl-3 col-lg-6 col-md-6 mb-30">
+                                    
+
+                                </div>
+                            </div>
+
+                            <div className="tab-pane fade" id="tab2" role="tabpanel" aria-labelledby="nav-id-2">
+                                <div className="row">
+
+                                   <div className="col-xl-6 col-lg-6 col-md-6 mb-30">
                                         <div className="pricing-style-one">
-                                            <h3>Enterprise </h3>
-                                            <div className="pricing">
-                                                Custom Price <span>One-time </span>
-                                            </div>
-                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="contact-us.html">Request Custom Software <i className="fas fa-arrow-right"></i></a>
+                                            <h3>Enterprise 1</h3>
+                                            <p>For businesses needing custom software.</p>
+                                            <div className="pricing">Custom Price</div>
+                                            <div className="punchline">Custom Quotation</div>
                                             <ul className="list-style-three">
                                                 <li>Custom billing workflows </li>
                                                 <li>Multiple shops and branches </li>
@@ -722,61 +691,24 @@ export default function Home() {
                                                 <li>Custom installation</li>
                                                 <li>Unlimited PDF generation</li>
                                             </ul>
+                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="contact-us.html">Request Custom Software <i className="fas fa-arrow-right"></i></a>
                                         </div>
                                     </div>
-
-                                </div>
-                            </div>
-
-                            <div className="tab-pane fade" id="tab2" role="tabpanel" aria-labelledby="nav-id-2">
-                                <div className="row">
-
-                                    <div className="col-xl-4 col-lg-6 col-md-6 mb-30">
+                                    <div className="col-xl-6 col-lg-6 col-md-6 mb-30">
                                         <div className="pricing-style-one">
-                                            <h3>Simplified</h3>
-                                            <div className="pricing">
-                                                $115.00 <span>Per user / Billed Yearly </span>
-                                            </div>
-                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="contact-us.html">Get Started <i className="fas fa-arrow-right"></i></a>
+                                            <h3>Enterprise 2</h3>
+                                            <p>For businesses needing custom software.</p>
+                                            <div className="pricing">Custom Price</div>
+                                            <div className="punchline">Custom Quotation</div>
                                             <ul className="list-style-three">
-                                                <li>Fast and Reliable</li>
-                                                <li>Discover Data Everywhere </li>
-                                                <li>Customer Management</li>
+                                                <li>Custom billing workflows </li>
+                                                <li>Multiple shops and branches </li>
+                                                <li>Custom products </li>
+                                                <li>Business dashboards </li>
+                                                <li>Custom installation</li>
+                                                <li>Unlimited PDF generation</li>
                                             </ul>
-                                        </div>
-                                    </div>
-
-                                    <div className="col-xl-4 col-lg-6 col-md-6 mb-30">
-                                        <div className="pricing-style-one active" style={{ backgroundImage: "url('/assets/img/shape/7.jpg')" }}>
-                                            <h3>Basic</h3>
-                                            <div className="pricing">
-                                                $149.99 <span>Per user / Billed Yearly </span>
-                                            </div>
-                                            <a className="btn btn-style-one mt-30" href="contact-us.html">Get Started <i className="fas fa-arrow-right"></i></a>
-                                            <ul className="list-style-three">
-                                                <li>Fast and Reliable </li>
-                                                <li>Discover Data Everywhere</li>
-                                                <li>Promotional Tools</li>
-                                                <li>Unlimited Bandwidth</li>
-                                                <li>Enrich Data with Context </li>
-                                                <li>Privacy Compliance</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-
-                                    <div className="col-xl-4 col-lg-6 col-md-6 mb-30">
-                                        <div className="pricing-style-one">
-                                            <h3>Business </h3>
-                                            <div className="pricing">
-                                                $199.50 <span>Per user / Billed Yearly </span>
-                                            </div>
-                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="contact-us.html">Get Started <i className="fas fa-arrow-right"></i></a>
-                                            <ul className="list-style-three">
-                                                <li>Fast and Reliable </li>
-                                                <li>Discover Data Everywhere</li>
-                                                <li>Promotional Tools</li>
-                                                <li>Unlimited Bandwidth</li>
-                                            </ul>
+                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="contact-us.html">Request Custom Software <i className="fas fa-arrow-right"></i></a>
                                         </div>
                                     </div>
 
@@ -785,7 +717,7 @@ export default function Home() {
 
                         </div>
                         <div className="row">
-                            <div className="col-lg-12 text-center">
+                            <div className="col-lg-12 text-center mt-4">
                                 All paid subscriptions are manually renewable. No automatic payments.
                             </div>
                         </div>
@@ -880,7 +812,7 @@ export default function Home() {
         <div className="container">
             <div className="row">
                 <div className="col-xl-4 col-lg-5">
-                    <span className="sub-title fade-amin-item">Recent Faq</span>
+                    <span className="sub-title fade-amin-item">Frequently Asked Question</span>
                     <div className="title-sm split-text"><div className="line"><div>Common</div> <div >answer</div> </div><div className="line" ><div>and</div> <div>question</div></div></div>
                     <div className="mt-30">
                         <div className="funfact-card bg-theme text-light fade-amin-item" data-delay="0.2">
@@ -1025,13 +957,13 @@ export default function Home() {
 
     <div id="Action" className="request-demo-area default-padding-bottom">
         <div className="container">
-            <div className="req-demo-wrap text-center text-light bg-theme" style={{ backgroundImage: "url('/assets/img/shape/2.jpg')" }}>
+            <div className="req-demo-wrap text-center text-light bg-theme" style={{ backgroundImage: "url('/assets/img/shape/1.jpg')" }}>
                 <div className="row">
                     <div className="col-xl-8 col-lg-10 mx-auto">
                         <p className="opacity-75">START YOUR BUSINESS JOURNEY</p>
                         <div className="title split-text">Ready to Make Billing Easier?</div>
                         <div className="fade-amin-item">
-                            <ul className="list-style-four mt-30">
+                            <ul className="list-style-four mt-30 mb-4">
                                 <li>Start with our free plan. </li>
                                 <li>No credit card.</li>
                                 <li>No subscription and no expiry.</li>
@@ -1051,14 +983,14 @@ export default function Home() {
                 <div className="row">
                     <div className="col-lg-12">
                         <div className="title split-text">Let's Talk About Your Business</div>
-                        <p>Need help choosing a plan or looking for customized billing software? Get in touch with our team. </p>
+                        <p>Have questions or need custom billing software? Tell us about your business. We are happy to help. </p>
                     </div>
                 </div>
             </div>
         </div>
         <div className="container">
-            <div className="row">
-                <div className="col-lg-5 pr-80 pr-md-15 pr-xs-15">
+            <div className="row justify-content-between">
+                <div className="col-lg-4 pr-80 pr-md-15 pr-xs-15">
                     <div className="contact-style-two-info fade-amin-item" data-delay="0.5">
                         <ul>
                             <li>
@@ -1120,11 +1052,13 @@ export default function Home() {
                             <div className="col-lg-12">
                                 <div className="form-group">
                                     <div className="form-group">
-                                              <select className="form-select" aria-label="Default select example" defaultValue="">
+                                              <select className="form-select" aria-label="Default select example" defaultValue="4">
                                                   <option value="" disabled>Select a Plan</option>
-                                                  <option value="1">Starter</option>
-                                                  <option value="2">Professional</option>
-                                                  <option value="3">Industry</option>
+                                                  <option value="1">Starter - Quick Bill Plan</option>
+                                                  <option value="2">Professional - All in One Plan</option>
+                                                  <option value="3">Industry - Optical Plan</option>
+                                                  <option value="4">Enterprise - Custom Plan</option>
+                                                  <option value="5">Other</option>
                                               </select>
                                           </div>
                                     <span className="alert-error"></span>
@@ -1156,48 +1090,23 @@ export default function Home() {
         </div>
     </div>
 
-    <footer id="Footer" className="footer-style-one bg-dark text-light overflow-hidden">
-        <div className="container">
-            <div className="row">
-                <div className="col-lg-12">
-                    <div className="footer-top-style-one">
-                        <div className="logo">
-                            <img src="/assets/img/logo-light.png" alt="Image Not Found" />
-                        </div>
-                        <ul className="social-style-two">
-                            <li>
-                                <a href="www.facebook.com" target="_blank"><i className="bi bi-facebook"></i> Facebook</a>
-                            </li>
-                            <li>
-                                <a href="www.instagram.com" target="_blank"><i className="bi bi-instagram"></i> Instagram</a>
-                            </li>
-                            <li>
-                                <a href="www.youtube.com" target="_blank"><i className="bi bi-youtube"></i> Youtube</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-       
-
+    <footer id="Footer" className="footer-style-one text-light overflow-hidden">
         <div className="container">
             <div className="f-items">
                 <div className="row">
                     <div className="col-lg-4 col-md-12 footer-item mt-50">
                         <div className="f-item about">
                             <div className="content">
-                                <h2 className="widget-title">About Company</h2>
-                                <p>Simple Billing & Business Management Software for Every Small Shop. </p>
-                                <form className="newsletter-style-two mt-35" action="#">
-                                    <input type="email" placeholder="Enter your email" className="form-control light-placeholder" name="email" />
-                                    <button type="submit"><i className="bi bi-send"></i></button>
-                                </form>
+                                <div className="logo">
+                                    <img src="/assets/img/logo-light.png" alt="Image Not Found" />
+                                </div>
+                                <p>eBillNext is easy billing software for small shops and businesses. Create bills, manage products, track stock and print invoices quickly.</p>
+                                <p>Our simple GST billing and inventory management software saves time and helps you manage your shop every day.</p>
                             </div>
                         </div>
                     </div>
-
-                    <div className="col-lg-8">
+                    <div className="col-lg-1"></div>
+                    <div className="col-lg-7">
                             <div className="row">
                                      <div className="col-lg-4 col-md-6 mt-50 footer-item pl-50 pl-md-15 pl-xs-15">
                         <div className="f-item link">
@@ -1215,9 +1124,9 @@ export default function Home() {
                         <div className="f-item link">
                             <h2 className="widget-title">Our Solutions</h2>
                             <ul className="useful-link">
-                                <li><a href="#Solution">Quick Billing</a></li>
-                                <li><a href="#Solution">Product Billing</a></li>
-                                <li><a href="#Solution">Optical Billing</a></li>
+                                <li><a href="#Solution">Quick Billing Software</a></li>
+                                <li><a href="#Solution">Product Billing Software</a></li>
+                                <li><a href="#Solution">Optical Billing Software</a></li>
                                 <li><a href="#Solution">Enterprise Software</a></li>
                             </ul>
                         </div>
@@ -1229,11 +1138,11 @@ export default function Home() {
                             <ul className="contact-list">
                                 <li>
                                     <h3>Email:</h3>
-                                    <a href="#">hello@ebillnext.com</a>
+                                    <a href="#">contact@ebillnext.com</a>
                                 </li>
                                 <li>
                                     <h3>Phone:</h3>
-                                    <a href="#">+(91)-13265-35648</a>
+                                    <a href="#">9437194371</a>
                                 </li>
                             </ul>
                         </div>
@@ -1241,11 +1150,33 @@ export default function Home() {
                     </div>
                     </div>
                 </div>
+                <div className="row mt-5">
+                    <div className="col-md-5">
+                        <ul className="social-style-two">
+                            <li>
+                                <a href="www.facebook.com" target="_blank"><i className="bi bi-facebook"></i> Facebook</a>
+                            </li>
+                            <li>
+                                <a href="www.instagram.com" target="_blank"><i className="bi bi-instagram"></i> Instagram</a>
+                            </li>
+                            <li>
+                                <a href="www.youtube.com" target="_blank"><i className="bi bi-youtube"></i> Youtube</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div className="col-md-7">
+                                    <form className="newsletter-style-two mt-35" action="#">
+                                    <input type="email" placeholder="Enter your email" className="form-control light-placeholder" name="email" />
+                                    <button type="submit">Subscribe <i className="bi bi-send"></i></button>
+                                </form>
+                    </div>
+                </div>
             </div>
         </div>
   
-        <div className="footer-style-one-bottom">
+        
             <div className="container">
+                <div className="footer-style-one-bottom">
                 <div className="row">
                     <div className="col-lg-6">
                         <p>&copy; Copyright 2027. All Rights Reserved by <a href="#">eBillNext</a></p>

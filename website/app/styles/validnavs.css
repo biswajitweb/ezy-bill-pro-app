@@ -1,23 +1,9 @@
-/* ----------------------------------
-
-Template Name: Validnavs - Multipurpose Navbar Menu
-Author: validtheme
-Description:
-Version: 1.0
-
-------------------------------------- */
-
-
 :root {
 	--box-shadow: 0 15px 20px -18px rgba(7, 20, 52, .15);
 	--box-shadow-secondary: 0 6px 12px rgba(0, 0, 0, 0.175);
 	--box-shadow-extra: 0 5px 50px 0 rgba(0, 0, 0, 0.15);
 	--box-shadow-dark: 0px 0px 0px;
 }
-
-
-/* Default for supporting bootstrap */
-
 
 
 .navbar .container,
@@ -1205,7 +1191,7 @@ nav.navbar.validnavs.brand-center {
 	nav.navbar.validnavs.navbar-box .container {
 		background: transparent;
 		padding: 0 15px;
-		border-radius: 50px;
+		border-radius: calc(var(--theme-border-radius) * 3);
 		border: 1px solid transparent;
 	}
 
@@ -2997,7 +2983,7 @@ form.search-form button i {
 
 @media (min-width: 1024px) {
 	nav.navbar ul.nav>li>a {
-		padding: 30px 13px;
+		padding: 30px 15px;
 		font-weight: 500;
 		font-size: 17px;
 		position: relative;
