@@ -672,7 +672,7 @@ p {
 
 .title {
 	font-weight: 500;
-	font-size: 65px;
+	font-size: 60px;
 	margin-top: -10px;
 	line-height: 1.2;
 	display: block;
@@ -681,7 +681,9 @@ p {
 	margin-bottom: 15px;
 	padding-top: 2px;
 }
-
+.title .line-break {
+	display: block;
+}
 .title-sm {
 	font-weight: 500;
 	font-size: 50px;
@@ -4486,7 +4488,8 @@ ul.list-style-three li::after {
 	display: none;
 }
 .pricing-style-one ul.list-style-three li{
-padding-left: 20px;
+	padding-left: 20px;
+	font-size: 18px;
 }
 .bg-dark .pricing-style-one.active {
 	border: none;
@@ -4495,9 +4498,9 @@ padding-left: 20px;
 .pricing-style-one .pricing {
 	margin-bottom: 7px;
 	display: block;
-	font-size: 52px;
+	font-size: 60px;
 	line-height: 1.2;
-	font-weight: 500;
+	font-weight: 600;
 	color: var(--color-heading);
 }
 
@@ -4560,11 +4563,12 @@ padding-left: 20px;
 
 .pricing-style-one h2,
 .pricing-style-one h3 {
-	font-size: 28px;
+	font-size: 32px;
 	font-weight: 500;
 	margin-bottom: 10px;
 }
-.pricing-style-one p {
+.pricing-style-one .p-desc {
+	font-size: 14px;
 	margin-bottom: 40px;
 }
 

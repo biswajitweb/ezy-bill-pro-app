@@ -245,3 +245,15 @@ html {
     margin-top: 20px;
     width: max-content;
 }
+
+.hero-title{
+    font-size: 65px;
+    line-height: 75px;
+    margin-bottom: 30px;
+}
+.hero-title span{
+    display: block;
+}
+.hero-title .other{
+    font-size: 40px;
+}
