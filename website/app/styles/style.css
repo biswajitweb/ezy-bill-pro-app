@@ -3160,13 +3160,21 @@ ul.integration-tools-list {
 
 ul.integration-tools-list li .icon {
 	display: inline-flex;
-	height: 150px;
+	height: 200px;
 	width: 200px;
 	background: var(--white);
 	border-radius: calc(var(--theme-border-radius) * 3);
 	flex-direction: column;
 	justify-content: center;
-	padding: 10px;
+	padding: 10px 10px 10px 15px;
+	align-items: flex-start;
+	text-align: left;
+}
+ul.integration-tools-list li .icon i{
+	font-size: 36px;
+}
+ul.integration-tools-list li .icon h4{
+	margin-bottom: 10px;
 }
 ul.integration-tools-list li .icon p{
 	margin-bottom: 0;
