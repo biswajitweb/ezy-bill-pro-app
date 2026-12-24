@@ -9,7 +9,8 @@ export default function Navbar() {
         <aside className="sidebar-content">
 
             <div className="sidebar-brand">
-                <img src={STATIC_IMAGE.LOGO} alt="Logo" />
+                <img className='logo' src={STATIC_IMAGE.LOGO} alt="Logo" />
+                <button className='btn btn-toggle-sidebar'><i class="bi bi-layout-sidebar"></i></button>
             </div>
 
             <nav className="sidebar-nav">
@@ -22,7 +23,7 @@ export default function Navbar() {
                         }
                     >
                         <i className={`bi ${menu.icon}`}></i>
-                        <span>{menu.title}</span>
+                        <span className='nav-text'>{menu.title}</span>
                     </NavLink>
                 ))}
             </nav>

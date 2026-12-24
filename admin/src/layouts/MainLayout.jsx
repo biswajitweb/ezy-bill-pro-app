@@ -7,7 +7,7 @@ import { Outlet } from 'react-router-dom'
 
 export default function MainLayout() {
     return (
-        <div className="admin-layout">
+        <div className="admin-layout small-sidebar">
             <Navbar />
             <Header />
 

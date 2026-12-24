@@ -3,7 +3,7 @@
   grid-area: sidebar-content;
   background: #0d0d0e;
   color: #fff;
-  overflow-y: auto;
+  // overflow-y: auto;
   position: relative;
   z-index: 2;
   @media (max-width: 767px) {
@@ -35,7 +35,9 @@
 .sidebar-brand {
   display: flex;
   align-items: center;
+  position: relative;
   padding: 10px 20px;
+  min-height: 65px;
   border-bottom: 1px solid #354467;
     @media (max-width: 767px) {
       display: none;
@@ -87,3 +89,63 @@
 }
 
 /* SIDEBAR END */
+
+.btn-toggle-sidebar{
+  color: #fff;
+  position: absolute;
+  right: 20px;
+  padding: 0;
+}
+
+.admin-layout{
+  &.small-sidebar{
+    .sidebar-content{
+      .sidebar-brand{
+        .logo{
+          display: none;
+        }
+        .btn-toggle-sidebar{
+          position: unset;
+        }
+      }
+      .sidebar-nav{
+        padding: 5px;
+        .nav-link{
+          position: relative;
+          justify-content: center;
+          .nav-text{
+            display: none;
+          }
+          &:hover{
+            .nav-text{
+              left: 50px;
+              padding: 10px;
+              display: block;
+              position: absolute;
+              white-space: nowrap;
+              border-radius: 0 6px 6px 0;
+              background-color: #0d0d0e;
+            }
+          }
+        }
+      }
+      .user-acount{
+        justify-content: center;
+        .user-info{
+          display: none;
+        }
+        &:hover{
+            .user-info{
+              left: 50px;
+              padding: 10px;
+              display: block;
+              position: absolute;
+              white-space: nowrap;
+              border-radius: 0 6px 6px 0;
+              background-color: #0d0d0e;
+        }
+        }
+      }
+    }
+  }
+}
