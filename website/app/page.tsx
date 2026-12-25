@@ -1,128 +1,274 @@
+
 "use client";
-import Image from "next/image";
+
+import { useState, useEffect } from "react";
 
 export default function Home() {
+  const [isSideMenuOpen, setIsSideMenuOpen] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  // Toggle Side Menu
+  const toggleSideMenu = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    setIsSideMenuOpen((prev) => !prev);
+  };
+
+  // Close Side Menu
+  const closeSideMenu = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    setIsSideMenuOpen(false);
+  };
+
+  // Toggle Mobile Menu
+  const toggleMobileMenu = () => {
+    setIsMobileMenuOpen((prev) => !prev);
+  };
+
+  // Close Mobile Menu
+  const closeMobileMenu = () => {
+    setIsMobileMenuOpen(false);
+  };
+
+  // Body Class
+  useEffect(() => {
+    document.body.classList.toggle("on-side", isSideMenuOpen);
+
+    return () => {
+      document.body.classList.remove("on-side");
+    };
+  }, [isSideMenuOpen]);
+
   return (
     <>
+      {/* Header */}
+      <header id="Header">
+        <nav
+          className={`navbar mobile-sidenav navbar-box navbar-default validnavs navbar-sticky no-background navbar-fixed ${
+            isSideMenuOpen ? "pause-sticked" : ""
+          }`}
+        >
+          <div className="container nav-box d-flex justify-content-between align-items-center">
 
-   <div className="back-to-top-wrapper">
-        <button id="back_to_top" type="button" className="back-to-top-btn">
-            <i className="bi bi-arrow-up"></i>
-        </button>
-    </div>
+            {/* Navbar Header */}
+            <div className="navbar-header">
+              <button
+                type="button"
+                className="navbar-toggle"
+                onClick={toggleMobileMenu}
+                aria-label="Toggle menu"
+                aria-expanded={isMobileMenuOpen}
+              >
+                <i className="bi bi-list"></i>
+              </button>
 
-    <header id="Header">
-        <nav className="navbar mobile-sidenav navbar-box navbar-default validnavs navbar-sticky no-background navbar-fixed">
-            <div className="container nav-box d-flex justify-content-between align-items-center">
-                <div className="navbar-header">
-                    <button type="button" className="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
-                        <i className="bi bi-list"></i>
-                    </button>
-                    <a className="navbar-brand" href="/">
-                        <img src="/assets/img/logo-light.png" className="logo logo-display" alt="Logo" />
-                        <img src="/assets/img/logo.png" className="logo logo-scrolled" alt="Logo" />
-                    </a>
-                </div>
-
-                <div className="collapse navbar-collapse" id="navbar-menu">
-
-                    <img src="/assets/img/logo.png" alt="Logo" />
-                    <button type="button" className="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
-                        <i className="bi bi-x-lg"></i>
-                    </button>
-
-                    <ul className="nav navbar-nav navbar-center" data-in="fadeInDown" data-out="fadeOutUp">
-                        <li><a href="#Feature">Features</a></li>
-                        <li><a href="#Solution">Solutions</a></li>
-                        <li><a href="#About">How It Works</a></li>
-                        <li><a href="#Pricing">Pricing</a></li>
-                        <li><a href="#Contact">Contact</a></li>
-                    </ul>
-                </div>
-
-                <div className="attr-right">
-
-                    <div className="attr-nav attr-box">
-                        <ul>
-                            <li className="side-menu">
-                                <a href="#">
-                                    <span className="bar-1"></span>
-                                    <span className="bar-2"></span>
-                                    <span className="bar-3"></span>
-                                </a>
-                            </li>
-                            <li className="button d-flex gap-2">
-                                <a className="btn btn-style-one light" href="#">Login</a>
-                                <a className="btn btn-style-one" href="#Pricing">Start Free</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                </div>
-
-
-                <div className="side">
-                    <a href="#" className="close-side"><i className="fas fa-times"></i></a>
-                    <div className="widget">
-                        <div className="logo">
-                            <img src="/assets/img/logo-light.png" alt="Logo" />
-                        </div>
-                        <p>
-                            Arrived compass prepare an on as. Reasonable particular on my it in sympathize. Size now easy eat hand how. Unwilling he departure elsewhere dejection at. Heart large seems may purse means.
-                        </p>
-                    </div>
-                    <div className="widget address">
-                        <div>
-                            <ul>
-                                <li>
-                                    <div className="content">
-                                        <p>Address</p>
-                                        <strong>101, DLF Cyber City, Bhubaneswar</strong>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div className="content">
-                                        <p>Email</p>
-                                        <strong>contact@ebillnext.com</strong>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div className="content">
-                                        <p>Contact</p>
-                                        <strong>9437194371</strong>
-                                    </div>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div className="widget newsletter">
-                        <h1>Get Subscribed!</h1>
-                        <form action="#">
-                            <div className="input-group stylish-input-group">
-                                <input type="email" placeholder="Enter your e-mail" className="form-control" name="email" />
-                                <span className="input-group-addon">
-                                    <button type="submit">
-                                        <i className="bi bi-arrow-right"></i>
-                                    </button>
-                                </span>
-                            </div>
-                        </form>
-                    </div>
-                    <div className="widget social">
-                        <ul className="link">
-                            <li><a href="#"><i className="fab fa-facebook-f"></i></a></li>
-                            <li><a href="#"><svg width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path fillRule="evenodd" clipRule="evenodd" d="M4.41177 0H0L5.23083 7.06953L0.334618 13H2.59681L6.29998 8.51461L9.58823 12.9588H14L8.6172 5.68381L8.62673 5.69636L13.2614 0.0825854H10.9992L7.55741 4.25145L4.41177 0ZM2.43522 1.2381H3.80866L11.5648 11.7206H10.1913L2.43522 1.2381Z" fill="currentcolor"></path>
-                            </svg></a></li>
-                            <li><a href="#"><i className="fab fa-linkedin-in"></i></a></li>
-                            <li><a href="#"><i className="fab fa-behance"></i></a></li>
-                        </ul>
-                    </div>
-                </div>
+              <a className="navbar-brand" href="/">
+                <img
+                  src="/assets/img/logo-light.png"
+                  className="logo logo-display"
+                  alt="Logo"
+                />
+                <img
+                  src="/assets/img/logo.png"
+                  className="logo logo-scrolled"
+                  alt="Logo"
+                />
+              </a>
             </div>
-            <div className="overlay-screen"></div>
+
+            {/* Navigation Menu */}
+            <div
+              className={`collapse navbar-collapse ${
+                isMobileMenuOpen ? "show" : ""
+              }`}
+              id="navbar-menu"
+            >
+              <img src="/assets/img/logo.png" alt="Logo" />
+
+              <button
+                type="button"
+                className="navbar-toggle"
+                onClick={toggleMobileMenu}
+                aria-label="Close menu"
+              >
+                <i className="bi bi-x-lg"></i>
+              </button>
+
+              <ul
+                className="nav navbar-nav navbar-center"
+                data-in="fadeInDown"
+                data-out="fadeOutUp"
+              >
+                <li>
+                  <a href="#Feature" onClick={closeMobileMenu}>
+                    Features
+                  </a>
+                </li>
+                <li>
+                  <a href="#Solution" onClick={closeMobileMenu}>
+                    Solutions
+                  </a>
+                </li>
+                <li>
+                  <a href="#About" onClick={closeMobileMenu}>
+                    How It Works
+                  </a>
+                </li>
+                <li>
+                  <a href="#Pricing" onClick={closeMobileMenu}>
+                    Pricing
+                  </a>
+                </li>
+                <li>
+                  <a href="#Contact" onClick={closeMobileMenu}>
+                    Contact
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            {/* Right Navigation */}
+            <div className="attr-right">
+              <div className="attr-nav attr-box">
+                <ul>
+                  {/* Side Menu Toggle */}
+                  <li className="side-menu">
+                    <a
+                      href="#"
+                      onClick={toggleSideMenu}
+                      aria-label="Open side menu"
+                      aria-expanded={isSideMenuOpen}
+                    >
+                      <span className="bar-1"></span>
+                      <span className="bar-2"></span>
+                      <span className="bar-3"></span>
+                    </a>
+                  </li>
+
+                  {/* Buttons */}
+                  <li className="button d-flex gap-2">
+                    <a className="btn btn-style-one light" href="#">
+                      Login
+                    </a>
+                    <a className="btn btn-style-one" href="#Pricing">
+                      Start Free
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Side Menu */}
+            <div className={`side ${isSideMenuOpen ? "on" : ""}`}>
+
+              {/* Close Button */}
+              <a
+                href="#"
+                className="close-side"
+                onClick={closeSideMenu}
+                aria-label="Close side menu"
+              >
+                <i className="bi bi-x"></i>
+              </a>
+
+              {/* Logo & Description */}
+              <div className="widget">
+                <div className="logo">
+                  <img
+                    src="/assets/img/logo-light.png"
+                    alt="Logo"
+                  />
+                </div>
+
+                <h4>How eBillNext Works</h4>  
+                <p>1. Create Account 2. Create Bill 3. Manage Shop</p>
+                <p>Free plan | 1-Month Free Trial</p>
+              </div>
+              <h3>Software Features</h3>
+              {/* Address */}
+              <div className="widget address">
+                <div>
+                  <ul>
+                    <li>
+                      <div className="content">
+                        <p>Smart Billing</p>
+                        <strong>Create bills quickly and easily.</strong>
+                      </div>
+                    </li>
+                     <li>
+                      <div className="content">
+                        <p>Product Management</p>
+                        <strong>Manage products, prices and categories.</strong>
+                      </div>
+                    </li>
+                     <li>
+                      <div className="content">
+                        <p>Barcode Management</p>
+                        <strong>Generate, print and scan barcodes.</strong>
+                      </div>
+                    </li>
+                    <li>
+                      <div className="content">
+                        <p>Stock Management</p>
+                        <strong>Track stock and product quantities.</strong>
+                      </div>
+                    </li>
+                     <li>
+                      <div className="content">
+                        <p>Customer Management</p>
+                        <strong>Save customer details and purchase history.</strong>
+                      </div>
+                    </li>
+                     <li>
+                      <div className="content">
+                        <p>Business Management</p>
+                        <strong>Save customer details and purchase history.</strong>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              {/* Newsletter */}
+              <div className="widget newsletter">
+                <a href="#Pricing" className="btn apple-btn"><i className="bi bi-whatsapp"></i> Start Free</a>
+                <a className="btn apple-btn-otline"><i className="bi bi-whatsapp"></i> Ask on WhatsApp</a>
+              </div>
+
+              {/* Social Links */}
+              <div className="widget social">
+                <ul className="link">
+                  <li>
+                    <a href="#">
+                      <i className="bi bi-facebook"></i>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <i className="bi bi-instagram"></i>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#">
+                      <i className="bi bi-youtube"></i>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+
+          </div>
+
+          {/* Overlay Screen */}
+          <div
+            className={`overlay-screen ${
+              isSideMenuOpen ? "on" : ""
+            }`}
+            onClick={() => setIsSideMenuOpen(false)}
+          ></div>
+
         </nav>
-    </header>
+      </header>
 
     <div id="Hero" className="banner-style-one bg-dark text-light bg-dark bg-cover" style={{ backgroundImage: "url('/assets/img/shape/1.jpg')" }}>
         <div className="shape">
@@ -149,8 +295,8 @@ export default function Home() {
                     <div className="banner-one-dashbaord">
                         <img src="/assets/img/dashboard/1.jpg" alt="Image Not Found" />
                         <div className="card-style-one bg-theme text-light">
-                            <p>Active Deals</p>
-                            <div className="js-counter">$265,800</div>
+                            <p>Invoices Generated</p>
+                            <div className="js-counter">₹3,42,800</div>
                             <img src="/assets/img/illustration/2.png" alt="Image Not Found" />
                         </div>
                     </div>
@@ -683,8 +829,8 @@ export default function Home() {
                                                 <li>One business owner </li>
                                                 <li>One shop / branch </li>
                                                 <li>Multiple users</li>
-                                                <li>Product and inventory management </li>
-                                                <li>Barcode generation and scanning</li>
+                                                <li>Product & inventory management </li>
+                                                <li>Barcode generation & scanning</li>
                                                 <li>Customer management</li>
                                                 <li>Sales reports</li>
                                                 <li>Own server and database</li>
@@ -697,38 +843,38 @@ export default function Home() {
                                         <div className="pricing-style-one active" style={{ backgroundImage: "url('/assets/img/shape/7-light.jpg')" }}>
                                             <h3>Business Pro</h3>
                                             <p>For businesses needing custom software.</p>
-                                            <div className="pricing">₹19,999 <span>start </span></div>
+                                            <div className="pricing">₹29,999 <span>start </span></div>
                                             <div className="punchline">For multi-branch businesses</div>
                                             <ul className="list-style-three">
-                                                <li>- Everything in Business </li>
-                                                <li>- Maximum 5 branches </li>
-                                                <li>- Multiple branch administrators </li>
-                                                <li>- Branch-wise products and customers </li>
-                                                <li>- Branch-wise sales reports</li>
-                                                <li>- Combined business reports</li>
-                                                <li>- Centralized invoice management</li>
-                                                <li>- Super Admin dashboard</li>
-                                                <li>- Branch-wise user permissions</li>
+                                                <li>Everything in Business </li>
+                                                <li>Maximum 5 branches </li>
+                                                <li>Multiple branch administrators</li>
+                                                <li>Branch-wise products & customers</li>
+                                                <li>Branch-wise sales reports</li>
+                                                <li>Combined business reports</li>
+                                                <li>Centralized invoice management</li>
+                                                <li>Super Admin dashboard</li>
+                                                <li>Branch-wise user permissions</li>
                                             </ul>
-                                            <a className="btn btn-style-one btn-border btn-dark mt-30" href="#Contact">Request Custom Software <i className="fas fa-arrow-right"></i></a>
+                                            <a className="btn btn-style-one mt-30" href="#Contact">Request Custom Software <i className="fas fa-arrow-right"></i></a>
                                         </div>
                                     </div>
                                      <div className="col-xl-4 col-lg-4 col-md-6 mb-30">
                                         <div className="pricing-style-one">
                                             <h3>Business Plus</h3>
                                             <p>For businesses needing custom software.</p>
-                                            <div className="pricing">Custom <span>start </span></div>
+                                            <div className="pricing">Custom <span>price </span></div>
                                             <div className="punchline">For Enterprise businesses</div>
                                             <ul className="list-style-three">
                                                 <li>Everything in Business Pro </li>
-                                                <li>Unlimited or customized branch configuration </li>
+                                                <li>Unlimited or customized branch </li>
                                                 <li>Custom billing modules </li>
                                                 <li>Industry-specific solutions </li>
                                                 <li>Custom products and workflows</li>
-                                                <li>Advanced reports and dashboards</li>
-                                                <li>Custom user roles and permissions</li>
+                                                <li>Advanced reports & dashboards</li>
+                                                <li>Custom user roles & permissions</li>
                                                 <li>Third-party API integrations</li>
-                                                <li>Custom database and server setup</li>
+                                                <li>Custom database & server setup</li>
                                             </ul>
                                             <a className="btn btn-style-one btn-border btn-dark mt-30" href="#Contact">Request Custom Software <i className="fas fa-arrow-right"></i></a>
                                         </div>
@@ -945,7 +1091,7 @@ export default function Home() {
                             </h2>
                             <div id="collapse8" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                                 <div className="accordion-body">
-                                    <p>On Enterprise plan</p>
+                                    <p>On Business plan</p>
                                 </div>
                             </div>
                         </article>
@@ -969,7 +1115,7 @@ export default function Home() {
                             </h2>
                             <div id="collapse10" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                                 <div className="accordion-body">
-                                    <p>Yes! Choose Enterprise and share your business requirements. We will provide a custom quotation</p>
+                                    <p>Yes! Choose Business Plan and share your business requirements. We will provide a custom quotation</p>
                                 </div>
                             </div>
                         </article>
@@ -1077,12 +1223,16 @@ export default function Home() {
                                 <div className="form-group">
                                     <div className="form-group">
                                               <select className="form-select" aria-label="Default select example" defaultValue="4">
-                                                  <option value="" disabled>Select a Plan</option>
-                                                  <option value="1">Starter - Quick Bill Plan</option>
-                                                  <option value="2">Professional - All in One Plan</option>
-                                                  <option value="3">Industry - Optical Plan</option>
-                                                  <option value="4">Enterprise - Custom Plan</option>
-                                                  <option value="5">Other</option>
+                                                   <option value="" disabled>Select a Plan</option>
+                                                    <option value="free">Free - ₹0 Forever</option>
+                                                    <option value="smart">Smart - ₹9 / Month</option>
+                                                    <option value="industry">Industry - ₹99 / Month</option>
+                                                    <option value="business">Business - ₹9,999 Lifetime</option>
+                                                    <option value="business-pro">Business Pro - ₹29,999 Lifetime</option>
+                                                    <option value="business-plus">Business Plus - Custom Pricing</option>
+                                                    <option value="custom">Custom Requirements</option>
+                                                    <option value="contact">Contact</option>
+                                                    <option value="other">Other</option>
                                               </select>
                                           </div>
                                     <span className="alert-error"></span>

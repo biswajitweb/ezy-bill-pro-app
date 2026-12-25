@@ -1133,7 +1133,7 @@ p {
 }
 
 .btn.circle {
-	border-radius: calc(var(--theme-border-radius) * 10);
+	border-radius: calc(var(--theme-border-radius) * 3);
 }
 
 .color-style-two .btn {
@@ -1251,7 +1251,7 @@ a.btn-simple:hover {
 }
 
 .navbar.navbar-box .attr-right .attr-nav li .btn {
-	border-radius: calc(var(--theme-border-radius) * 10);
+	border-radius: calc(var(--theme-border-radius) * 3);
 	padding: 13px 35px;
 }
 
@@ -2465,7 +2465,7 @@ a.btn-simple:hover {
 /* ============================================================== 
     # Nice Select Styles
 =================================================================== */
-.nice-select {
+/* .nice-select {
 	-webkit-tap-highlight-color: transparent;
 	background-color: var(--white);
 	border: solid 1px #e8e8e8;
@@ -2664,7 +2664,7 @@ a.btn-simple:hover {
 	font-family: "bootstrap-icons";
 	font-weight: 300;
 	color: var(--white);
-}
+} */
 
 
 /* ============================================================== 
@@ -4038,7 +4038,7 @@ ul.integration-tools-list li .icon img {
 	background: transparent;
 	overflow: hidden;
 	border-radius: 0;
-	border-bottom: 1px solid #b7b5c6;
+	border-bottom: 1px solid #d9d9d9;
 }
 
 .accordion-style-one-item:last-child {
@@ -4074,8 +4074,7 @@ ul.integration-tools-list li .icon img {
 .accordion-style-one-item .accordion-body {
 	padding: 0;
 	padding-bottom: 30px;
-	border-top: 1px solid #b7b5c6;
-	padding-top: 25px;
+	padding-top: 0px;
 }
 
 .accordion-style-one-item .accordion-body h3 {
@@ -4445,7 +4444,7 @@ ul.list-style-three li::after {
 }
 
 .pricing-style-one {
-	padding: 50px;
+	padding: 50px 30px 50px 50px;
 	background: var(--white);
 	border-radius: calc(var(--theme-border-radius) * 5);
 	height: 100%;
