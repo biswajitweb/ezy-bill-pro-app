@@ -18,6 +18,66 @@
   box-sizing: border-box;
 }
 
+.btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 24px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow:
+        0 2px 4px -4px rgba(0, 0, 0, 0.15),
+        0 5px 12px -12px rgba(0, 0, 0, 0.18);
+    transition: all 0.25s ease;
+}
+.apple-btn {
+    background: linear-gradient(
+        180deg,
+        var(--bs-primary) 0%,
+        var(--bs-primary, var(--bs-primary)) 100%
+    );
+    color: #fff;
+}
+
+/* Hover Effect */
+.apple-btn:hover {
+    color: #fff;
+    background: linear-gradient(
+        180deg,
+        var(--bs-primary) 0%,
+        var(--bs-primary) 100%
+    );
+    box-shadow:
+        0 4px 8px rgba(33, 175, 72, 0.2),
+        0 8px 18px rgba(33, 175, 72, 0.25);
+    transform: translateY(-2px);
+}
+
+/* Click Effect */
+.apple-btn:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 5px rgba(33, 175, 72, 0.15);
+}
+
+/* Focus */
+.apple-btn:focus-visible {
+    outline: 3px solid rgba(33, 175, 72, 0.25);
+    outline-offset: 3px;
+}
+
+/* Disabled */
+.apple-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
 
 .btn-primary {
     --bs-btn-color: #ffffff;
@@ -507,3 +567,8 @@ html, body {
   align-items: center;
   justify-content: center;
 }
+
+.form-label {
+    font-size: 16px;
+}
+

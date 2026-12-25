@@ -47,7 +47,7 @@ export default function Settings() {
           <tr>
             <td></td>
             <td>
-              <button className="btn btn-primary">Update</button>
+              <button className="btn apple-btn">Update</button>
             </td>
           </tr>
         </tbody>
@@ -81,7 +81,7 @@ export default function Settings() {
                 <option value="2">5%</option>
                 <option value="3">12%</option>
                 <option value="4">18%</option>
-                <option value="5">40%</option>
+                <option value="5">28%</option>
               </select>
             </td>
           </tr>
@@ -90,7 +90,7 @@ export default function Settings() {
             <td>
               <div className="form-check form-check-inline">
                 <input className="form-check-input" type="radio" name="inlineRadioOptions" id="inlineRadio1"
-                  value="option1" />
+                  value="option1" defaultChecked  />
                 <label className="form-check-label" for="inlineRadio1">Inclusive</label>
               </div>
               <div className="form-check form-check-inline">
@@ -103,7 +103,7 @@ export default function Settings() {
           <tr>
             <td></td>
             <td>
-              <button className="btn btn-primary">Update</button>
+              <button className="btn apple-btn">Update</button>
             </td>
           </tr>
         </tbody>
@@ -152,7 +152,7 @@ export default function Settings() {
           <tr>
             <td></td>
             <td>
-              <button className="btn btn-primary">Update</button>
+              <button className="btn apple-btn">Update</button>
             </td>
           </tr>
         </tbody>
@@ -166,9 +166,18 @@ export default function Settings() {
           <tr>
             <td width="25%">Currency</td>
             <td width="75%">
-              <select className="form-select" aria-label="Default select example">
-                <option value="1" selected>INR (₹)</option>
-              </select>
+             <select className="form-select" defaultValue="INR">
+              <option value="INR">INR (₹) - Indian Rupee</option>
+              <option value="USD">USD ($) - US Dollar</option>
+              <option value="GBP">GBP (£) - British Pound</option>
+              <option value="EUR">EUR (€) - Euro</option>
+              <option value="AED">AED (د.إ) - UAE Dirham</option>
+              <option value="SAR">SAR (﷼) - Saudi Riyal</option>
+              <option value="JPY">JPY (¥) - Japanese Yen</option>
+              <option value="CNY">CNY (¥) - Chinese Yuan</option>
+              <option value="CHF">CHF (CHF) - Swiss Franc</option>
+              <option value="THB">THB (฿) - Thai Baht</option>
+            </select>
             </td>
           </tr>
           <tr>
@@ -191,7 +200,7 @@ export default function Settings() {
           <tr>
             <td></td>
             <td>
-              <button className="btn btn-primary">Update</button>
+              <button className="btn apple-btn">Update</button>
             </td>
           </tr>
         </tbody>

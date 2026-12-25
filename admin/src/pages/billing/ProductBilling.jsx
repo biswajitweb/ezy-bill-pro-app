@@ -232,9 +232,10 @@ export default function ProductBilling() {
                   <label for="gstTax" class="form-label fw-semibold small"> GST / Tax </label>
                   <select class="form-select" id="gstTax">
                     <option value="0" selected>0%</option>
-                    <option value="5">5%</option>
-                    <option value="18">18%</option>
-                    <option value="40">40%</option>
+                    <option value="1">5%</option>
+                    <option value="2">12%</option>
+                    <option value="3">18%</option>
+                    <option value="4">24%</option>
                   </select>
                 </div>
               </div>
@@ -269,7 +270,7 @@ export default function ProductBilling() {
                   Cash
                 </button>
 
-                <button type="button" class="btn btn-primary flex-fill">
+                <button type="button" class="btn apple-btn flex-fill">
                   UPI
                 </button>
 
@@ -283,11 +284,11 @@ export default function ProductBilling() {
               </div>
 
               <div class="d-grid gap-2">
-                <button type="button" class="btn btn-primary btn-lg">
+                <button type="button" class="btn apple-btn">
                   Create Bill
                 </button>
 
-                <button type="button" class="btn btn-light btn-lg">
+                <button type="button" class="btn btn-light">
                   Cancel
                 </button>
               </div>
